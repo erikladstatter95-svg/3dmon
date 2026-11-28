@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('3dmon_theme') || 'dark';
+      if (savedTheme !== 'light' && savedTheme !== 'dark') savedTheme = 'dark';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+    } catch (e) {}
+  </script>
+
+  <!-- Filtro de Trafico Interno (?soy_erik=1 / ?soy_3dmon=1 / localhost / localStorage) -->
+  <script id="dm-internal-filter">
+    (function () {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik') || p.get('soy_3dmon');
+        if (mode === '1') {
+          localStorage.setItem('dm_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('dm_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('dm_ignore_analytics') === '1'
+        ) {
+          window._dmIgnoreAnalytics = true;
+          window['ga-disable-G-E76DZMT0FL'] = true;
+        }
+        if (mode === '1' || mode === '0') {
+          window.addEventListener('DOMContentLoaded', function () {
+            var b = document.createElement('div');
+            b.style.cssText = 'position:fixed;bottom:20px;right:20px;z-index:99999;background:#0f172a;color:#3D8700;border:1px solid #3D8700;padding:12px 18px;border-radius:10px;font-family:sans-serif;font-size:13px;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,0.5);max-width:340px;';
+            b.textContent = mode === '1'
+              ? 'Filtro Interno Activado: Tus visitas en este navegador ya NO cuentan en GA4.'
+              : 'Filtro Interno Desactivado: Este navegador vuelve a enviar datos a GA4.';
+            document.body.appendChild(b);
+            setTimeout(function () { b.remove(); }, 6000);
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <title>Lámparas litofanías con foto en 3D: regalos con luz | 3DMON</title>
+  <meta name="description" content="Regalá lámparas litofanías impresas en 3D con tu foto favorita: apagadas son minimalistas y al encender la luz revelan la imagen con nitidez. Pedilas en 3DMON." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://3dmon.shop/blog/lamparas-litofania-foto-3d/" />
+  <link rel="icon" type="image/png" href="/logo-solo.png" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="3DMON" />
+  <meta property="og:url" content="https://3dmon.shop/blog/lamparas-litofania-foto-3d/" />
+  <meta property="og:title" content="Lámparas litofanías con foto en 3D: regalos con luz | 3DMON" />
+  <meta property="og:description" content="Regalá lámparas litofanías impresas en 3D con tu foto favorita: apagadas son minimalistas y al encender la luz revelan la imagen con nitidez. Pedilas en 3DMON." />
+  <meta property="og:image" content="https://3dmon.shop/images/blog/lamparas-litofania-foto-3d.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lámparas litofanías con foto en 3D: regalos con luz | 3DMON" />
+  <meta name="twitter:description" content="Regalá lámparas litofanías impresas en 3D con tu foto favorita: apagadas son minimalistas y al encender la luz revelan la imagen con nitidez. Pedilas en 3DMON." />
+  <meta name="twitter:image" content="https://3dmon.shop/images/blog/lamparas-litofania-foto-3d.jpg" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E76DZMT0FL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    if (!window._dmIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-E76DZMT0FL');
+    }
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://3dmon.shop/blog/lamparas-litofania-foto-3d/#article",
+      "headline": "Lámparas litofanías con foto en 3D: cómo funcionan y por qué sorprenden",
+      "description": "Regalá lámparas litofanías impresas en 3D con tu foto favorita: apagadas son minimalistas y al encender la luz revelan la imagen con nitidez. Pedilas en 3DMON.",
+      "inLanguage": "es-AR",
+      "mainEntityOfPage": "https://3dmon.shop/blog/lamparas-litofania-foto-3d/",
+      "datePublished": "2026-11-28T15:40:00-03:00",
+      "dateModified": "2026-11-28T15:40:00-03:00",
+      "author": {
+        "@type": "Organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/"
+      },
+      "publisher": {
+        "@type": "LocalBusiness",
+        "@id": "https://3dmon.shop/#organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://3dmon.shop/logo-main.png"
+        }
+      },
+      "image": "https://3dmon.shop/images/blog/lamparas-litofania-foto-3d.jpg",
+      "breadcrumb": {
+        "@id": "https://3dmon.shop/blog/lamparas-litofania-foto-3d/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://3dmon.shop/blog/lamparas-litofania-foto-3d/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://3dmon.shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://3dmon.shop/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Lámparas litofanías con foto en 3D",
+          "item": "https://3dmon.shop/blog/lamparas-litofania-foto-3d/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://3dmon.shop/blog/lamparas-litofania-foto-3d/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿La lámpara litofanía viene con el foco o tira LED incluida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Podemos entregar la pantalla lista para usar con base y luz LED cálida incluida, o solo la pantalla si ya tenés una base o velador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La imagen se borra o se despega con el tiempo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nunca. Como la foto está tallada físicamente en el propio plástico de la lámpara, no hay tinta ni pegamento que pueda decolorarse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué tipo de luz queda mejor para una litofanía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La luz LED blanco cálido o neutro resalta los tonos de piel y da un ambiente muy acogedor en mesas de luz o escritorios."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede agregar una fecha, nombre o frase debajo de la foto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Podemos grabar una dedicatoria corta o una fecha en la base o en el borde inferior de la lámpara."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto tarda en hacerse una lámpara con foto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Al imprimirse con detalle fino para lograr buena definición fotográfica, demora entre 3 y 5 días hábiles de producción."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hacen envíos de lámparas litofanías a toda Argentina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Viajan protegidas en caja con relleno amortiguador a cualquier provincia."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/blog.css" />
+</head>
+
+<body>
+  <header class="main-header">
+    <a href="/" class="header-brand" aria-label="3DMON Inicio">
+      <img src="/logo-solo.png" alt="3DMON Logo" class="header-logo" />
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="/#servicios" class="nav-anchor-link">Cómo Trabajamos</a>
+      <a href="/#proyectos" class="nav-anchor-link">Portafolio</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Cambiar entre modo claro y oscuro">
+        <span class="theme-opt theme-opt-light">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <span class="theme-label">Modo Claro</span>
+        </span>
+        <span class="theme-opt theme-opt-dark">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span class="theme-label">Modo Oscuro</span>
+        </span>
+      </button>
+      <a href="https://wa.me/542644113760" class="nav-cta" target="_blank" rel="noopener noreferrer">
+        Pedí tu Presupuesto
+      </a>
+    </nav>
+  </header>
+
+  <main class="article-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Inicio</a>
+      <span aria-hidden="true">/</span>
+      <a href="/blog/">Blog</a>
+      <span aria-hidden="true">/</span>
+      <span>Lámparas litofanías con foto en 3D</span>
+    </nav>
+
+    <article>
+      <header>
+        <div class="article-meta-row">
+          <span class="axis-badge axis-principiantes">Comprador y Redes</span>
+          <span>Actualizado 28 de noviembre de 2026 · 5 min de lectura</span>
+        </div>
+
+        <h1 class="article-title">Lámparas litofanías con foto en 3D: cómo funcionan y por qué sorprenden</h1>
+
+        <section class="direct-answer" aria-label="Respuesta directa">
+          <p class="direct-answer-label">Respuesta Directa</p>
+          <p>Las <strong>lámparas litofanías con foto en 3D</strong> convierten cualquier fotografía tuya en un relieve de espesores variables: apagada luce como una pieza blanca minimalista y al encender la luz cálida detrás revela tu foto con detalle fotográfico. En 3DMON las fabricamos a medida en formatos curvos, cilíndricos o temáticos con envío nacional.</p>
+        </section>
+
+        <div class="direct-cta-bar" role="region" aria-label="Consulta rápida por WhatsApp">
+          <p class="direct-cta-text"><strong>¿Querés encargarlo hoy?</strong> Cotizá gratis por WhatsApp con el link de esta guía.</p>
+          <button type="button" class="nav-cta" data-wa-msg="Hola 3DMON, quiero encargar una lámpara litofanía personalizada con foto en 3D.">
+            Pedir Presupuesto
+          </button>
+        </div>
+
+        <figure class="article-hero-figure">
+          <img
+            src="/images/blog/lamparas-litofania-foto-3d.jpg"
+            alt="Lámpara litofanía impresa en 3D encendida con luz cálida mostrando una silueta detallada sobre mesa de madera"
+            width="1200"
+            height="675"
+            loading="eager"
+            decoding="async"
+          />
+        </figure>
+      </header>
+
+      <div class="article-body">
+<p>Si alguna vez viste en Instagram o TikTok una lámpara blanca que al tocar el interruptor hace aparecer mágicamente la foto de una pareja, una mascota o un paisaje familiar, lo que viste es una <strong>litofanía impresa en 3D</strong>. No lleva tinta ni papel pegado: es pura física de luz atravesando plástico en distintos espesores.</p>
+
+        <h2>Cómo funciona la magia de la litofanía 3D</h2>
+        <p>El principio es simple y súper duradero: imprimimos la pantalla en PLA blanco o marfil especial variando el grosor punto por punto (desde menos de 1 mm en las zonas más iluminadas hasta más de 3 mm en las sombras). Cuando la luz LED pasa desde atrás, deja pasar más brillo donde el plástico es fino y bloquea la luz donde es grueso, formando una imagen nítida y con profundidad real.</p>
+
+        <h2>Formatos de lámparas y veladores que podés pedir</h2>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="Formatos de lámparas litofanías y veladores 3D disponibles">
+          <table>
+            <caption>Opciones populares de lámparas litofanías y veladores temáticos</caption>
+            <thead>
+              <tr>
+                <th>Formato</th>
+                <th>Cuántas fotos lleva</th>
+                <th>Ideal para</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Formato"><strong>Pantalla curva de escritorio</strong></td>
+                <td data-label="Fotos">1 foto panorámica o vertical</td>
+                <td data-label="Ideal">Regalos de pareja, retratos y mesas de luz</td>
+              </tr>
+              <tr>
+                <td data-label="Formato"><strong>Velador cilíndrico 360°</strong></td>
+                <td data-label="Fotos">Hasta 3 o 4 fotos unidas</td>
+                <td data-label="Ideal">Recuerdos familiares, viajes y Día de la Madre/Padre</td>
+              </tr>
+              <tr>
+                <td data-label="Formato"><strong>Cubo o caja de luz (Lightbox)</strong></td>
+                <td data-label="Fotos">1 a 4 caras intercambiables</td>
+                <td data-label="Ideal">Decoración gamer, anime, cine o logo de marca</td>
+              </tr>
+              <tr>
+                <td data-label="Formato"><strong>Lámpara lunar o temática</strong></td>
+                <td data-label="Fotos">Foto integrada + textura lunar o frase</td>
+                <td data-label="Ideal">Cumpleaños, dormitorios infantiles y aniversarios</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Qué foto elegir para que se vea increíble</h2>
+        <p>Para lograr el mejor contraste al encender la lámpara, te conviene elegir una foto bien iluminada donde las caras o el sujeto principal estén cerca y enfocados (evitando fotos muy oscuras o sacadas de muy lejos con poca resolución). Si querés, mandanos 2 o 3 fotos candidatas por WhatsApp y te decimos cuál va a quedar más nítida antes de imprimir. Mirá también otras ideas en <a href="/blog/regalos-personalizados-en-3d/">regalos personalizados en 3D</a> y <a href="/blog/figuras-impresas-en-3d/">figuras impresas en 3D a pedido</a>.</p>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Preguntas Frecuentes</h2>
+          <details class="faq-item">
+            <summary>¿La lámpara litofanía viene con el foco o tira LED incluida?</summary>
+            <div class="faq-answer"><p>Podemos entregar la pantalla lista para usar con base y luz LED cálida incluida, o solo la pantalla si ya tenés una base o velador.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿La imagen se borra o se despega con el tiempo?</summary>
+            <div class="faq-answer"><p>Nunca. Como la foto está tallada físicamente en el propio plástico de la lámpara, no hay tinta ni pegamento que pueda decolorarse.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Qué tipo de luz queda mejor para una litofanía?</summary>
+            <div class="faq-answer"><p>La luz LED blanco cálido o neutro resalta los tonos de piel y da un ambiente muy acogedor en mesas de luz o escritorios.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Se puede agregar una fecha, nombre o frase debajo de la foto?</summary>
+            <div class="faq-answer"><p>Sí. Podemos grabar una dedicatoria corta o una fecha en la base o en el borde inferior de la lámpara.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cuánto tarda en hacerse una lámpara con foto?</summary>
+            <div class="faq-answer"><p>Al imprimirse con detalle fino para lograr buena definición fotográfica, demora entre 3 y 5 días hábiles de producción.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Hacen envíos de lámparas litofanías a toda Argentina?</summary>
+            <div class="faq-answer"><p>Sí. Viajan protegidas en caja con relleno amortiguador a cualquier provincia.</p></div>
+          </details>
+        </section>
+
+        <aside class="cta-box">
+          <h2>Convertí tu foto favorita en una lámpara única</h2>
+          <p>Mandanos la foto por WhatsApp y elegí si la querés curva de escritorio, velador cilíndrico o caja de luz; te asesoramos sin cargo.</p>
+          <div class="cta-actions">
+            <button
+              type="button"
+              class="nav-cta"
+              data-wa-msg="Hola 3DMON, quiero encargar una lámpara litofanía personalizada con foto en 3D."
+            >
+              Consultar por WhatsApp
+            </button>
+            <a href="/" class="btn-outline-gold">Conocer Servicios 3DMON</a>
+          </div>
+        </aside>
+
+        <section class="related-reading" aria-labelledby="related-heading">
+          <h2 id="related-heading">Seguir leyendo</h2>
+          <div class="related-grid">
+            <a href="/blog/setups-gamer-escritorio-3d/" class="related-card">
+              <span class="axis-badge axis-principiantes">Comprador y Redes</span>
+              <h3>Setups gamer y de escritorio en 3D: soportes de joysticks, auris y cables</h3>
+              <p>Combos estéticos y funcionales para ordenar tu escritorio o setup gamer: soportes de joysticks, porta auriculares y canaletas ocultacables.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/objetos-utiles-hogar-3d/" class="related-card">
+              <span class="axis-badge axis-principiantes">Comprador y Redes</span>
+              <h3>Objetos útiles impresos en 3D que usás todos los días en casa</h3>
+              <p>Soluciones ingeniosas y económicas impresas en 3D para ordenar cajones, cocina, baño y cables sin agujerear paredes ni gastar de más.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/fidgets-articulados-impresos-3d/" class="related-card">
+              <span class="axis-badge axis-principiantes">Comprador y Redes</span>
+              <h3>Fidgets mecánicos y figuras articuladas en 3D: los virales para regalar</h3>
+              <p>Por qué los dragones articulados, engranajes planetarios y clickers impresos en 3D son furor para concentrarse, decorar y regalar.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="/logo-solo.png" alt="3DMON" style="height: 40px; margin-bottom: 14px;" />
+        <p>Micropyme de Impresión 3D</p>
+        <p>San Juan, Capital</p>
+        <p>Envíos a todo el país</p>
+      </div>
+      <div class="footer-col">
+        <h4>SERVICIOS</h4>
+        <p>Impresión PLA / PETG</p>
+        <p>Prototipado Rápido</p>
+        <p>Pedidos Mayoristas</p>
+      </div>
+      <div class="footer-col">
+        <h4>GUÍAS Y BLOG</h4>
+        <a href="/blog/">Blog y Guías 3D</a>
+        <a href="/blog/?eje=principiantes">Comprador y Redes</a>
+        <a href="/blog/?eje=tecnico">Soluciones por Material</a>
+        <a href="/blog/?eje=comercial">Servicios y Presupuestos</a>
+      </div>
+      <div class="footer-col">
+        <h4>SEGUINOS</h4>
+        <a href="https://www.instagram.com/3d.mon_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/542644113760" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 3DMON - Laboratorio de Impresión. Todos los derechos reservados.</p>
+      <a
+        href="https://erikwebsite.com/"
+        target="_blank"
+        rel="noopener"
+        title="Diseño y desarrollo web de alta velocidad - Erik Website"
+        class="erik-badge"
+      >
+        <span class="erik-dot" aria-hidden="true"></span>
+        Desarrollo web por <strong>Erik Website</strong>
+      </a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/blog.js"></script>
+</body>
+
+</html>

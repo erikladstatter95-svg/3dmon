@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('3dmon_theme') || 'dark';
+      if (savedTheme !== 'light' && savedTheme !== 'dark') savedTheme = 'dark';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+    } catch (e) {}
+  </script>
+
+  <!-- Filtro de Trafico Interno (?soy_erik=1 / ?soy_3dmon=1 / localhost / localStorage) -->
+  <script id="dm-internal-filter">
+    (function () {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik') || p.get('soy_3dmon');
+        if (mode === '1') {
+          localStorage.setItem('dm_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('dm_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('dm_ignore_analytics') === '1'
+        ) {
+          window._dmIgnoreAnalytics = true;
+          window['ga-disable-G-E76DZMT0FL'] = true;
+        }
+        if (mode === '1' || mode === '0') {
+          window.addEventListener('DOMContentLoaded', function () {
+            var b = document.createElement('div');
+            b.style.cssText = 'position:fixed;bottom:20px;right:20px;z-index:99999;background:#0f172a;color:#3D8700;border:1px solid #3D8700;padding:12px 18px;border-radius:10px;font-family:sans-serif;font-size:13px;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,0.5);max-width:340px;';
+            b.textContent = mode === '1'
+              ? 'Filtro Interno Activado: Tus visitas en este navegador ya NO cuentan en GA4.'
+              : 'Filtro Interno Desactivado: Este navegador vuelve a enviar datos a GA4.';
+            document.body.appendChild(b);
+            setTimeout(function () { b.remove(); }, 6000);
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <title>Modelado e impresión 3D desde una foto o pieza | 3DMON</title>
+  <meta name="description" content="¿No tenés el archivo STL? En 3DMON diseñamos e imprimimos tu pieza en 3D a partir de fotos con medidas, un dibujo o el repuesto roto." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://3dmon.shop/blog/modelado-3d-desde-foto/" />
+  <link rel="icon" type="image/png" href="/logo-solo.png" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="3DMON" />
+  <meta property="og:url" content="https://3dmon.shop/blog/modelado-3d-desde-foto/" />
+  <meta property="og:title" content="Modelado e impresión 3D desde una foto o pieza | 3DMON" />
+  <meta property="og:description" content="¿No tenés el archivo STL? En 3DMON diseñamos e imprimimos tu pieza en 3D a partir de fotos con medidas, un dibujo o el repuesto roto." />
+  <meta property="og:image" content="https://3dmon.shop/images/blog/modelado-3d-desde-foto.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Modelado e impresión 3D desde una foto o pieza | 3DMON" />
+  <meta name="twitter:description" content="¿No tenés el archivo STL? En 3DMON diseñamos e imprimimos tu pieza en 3D a partir de fotos con medidas, un dibujo o el repuesto roto." />
+  <meta name="twitter:image" content="https://3dmon.shop/images/blog/modelado-3d-desde-foto.jpg" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E76DZMT0FL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    if (!window._dmIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-E76DZMT0FL');
+    }
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://3dmon.shop/blog/modelado-3d-desde-foto/#article",
+      "headline": "Cómo diseñamos e imprimimos una pieza en 3D desde fotos o una muestra rota",
+      "description": "¿No tenés el archivo STL? En 3DMON diseñamos e imprimimos tu pieza en 3D a partir de fotos con medidas, un dibujo o el repuesto roto.",
+      "inLanguage": "es-AR",
+      "mainEntityOfPage": "https://3dmon.shop/blog/modelado-3d-desde-foto/",
+      "datePublished": "2026-11-28T15:40:00-03:00",
+      "dateModified": "2026-11-28T15:40:00-03:00",
+      "author": {
+        "@type": "Organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/"
+      },
+      "publisher": {
+        "@type": "LocalBusiness",
+        "@id": "https://3dmon.shop/#organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://3dmon.shop/logo-main.png"
+        }
+      },
+      "image": "https://3dmon.shop/images/blog/modelado-3d-desde-foto.jpg",
+      "breadcrumb": {
+        "@id": "https://3dmon.shop/blog/modelado-3d-desde-foto/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://3dmon.shop/blog/modelado-3d-desde-foto/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://3dmon.shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://3dmon.shop/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Modelado 3D a medida desde foto",
+          "item": "https://3dmon.shop/blog/modelado-3d-desde-foto/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://3dmon.shop/blog/modelado-3d-desde-foto/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Pueden diseñar una pieza 3D a partir de un dibujo hecho a mano en papel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Un boceto claro con las medidas principales en centímetros o milímetros y una explicación breve suele ser suficiente para piezas funcionales y soportes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿También modelan personajes o rostros realistas desde fotos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para piezas mecánicas, soportes, logos, cortantes y arquitectura el modelado desde fotos es rápido y preciso. Esculturas orgánicas hiperrealistas requieren escultura artística mucho más costosa, por lo que siempre te asesoramos antes si conviene."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Me envían una imagen previa del diseño 3D antes de imprimirlo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Antes de mandar la pieza a máquina te mostramos capturas del modelo 3D con sus medidas para que apruebes la forma."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si la pieza original está partida en varios pedazos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Juntá las partes sobre la mesa junto a una regla para la foto y nosotros reconstruimos la geometría completa, incluso reforzando la zona donde se quebró."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto tiempo demora diseñar e imprimir una pieza desde foto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El diseño suele estar listo en 24 a 72 horas según la complejidad, y la impresión demora entre 1 y 3 días hábiles más."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Si estoy en otra provincia igual pueden diseñarme la pieza?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Trabajamos a distancia con clientes de toda Argentina guiándolos por WhatsApp para tomar las medidas correctas."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/blog.css" />
+</head>
+
+<body>
+  <header class="main-header">
+    <a href="/" class="header-brand" aria-label="3DMON Inicio">
+      <img src="/logo-solo.png" alt="3DMON Logo" class="header-logo" />
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="/#servicios" class="nav-anchor-link">Cómo Trabajamos</a>
+      <a href="/#proyectos" class="nav-anchor-link">Portafolio</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Cambiar entre modo claro y oscuro">
+        <span class="theme-opt theme-opt-light">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <span class="theme-label">Modo Claro</span>
+        </span>
+        <span class="theme-opt theme-opt-dark">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span class="theme-label">Modo Oscuro</span>
+        </span>
+      </button>
+      <a href="https://wa.me/542644113760" class="nav-cta" target="_blank" rel="noopener noreferrer">
+        Pedí tu Presupuesto
+      </a>
+    </nav>
+  </header>
+
+  <main class="article-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Inicio</a>
+      <span aria-hidden="true">/</span>
+      <a href="/blog/">Blog</a>
+      <span aria-hidden="true">/</span>
+      <span>Modelado 3D a medida desde foto</span>
+    </nav>
+
+    <article>
+      <header>
+        <div class="article-meta-row">
+          <span class="axis-badge axis-tecnico">Soluciones por Material</span>
+          <span>Actualizado 28 de noviembre de 2026 · 5 min de lectura</span>
+        </div>
+
+        <h1 class="article-title">Cómo diseñamos e imprimimos una pieza en 3D desde fotos o una muestra rota</h1>
+
+        <section class="direct-answer" aria-label="Respuesta directa">
+          <p class="direct-answer-label">Respuesta Directa</p>
+          <p>El <strong>modelado 3D desde una foto</strong> o muestra física permite fabricar piezas únicas, repuestos rotos y accesorios personalizados aunque no tengas ningún archivo STL ni conocimientos de diseño. En 3DMON relevamos las medidas clave por WhatsApp o en taller, creamos el modelo digital y te enviamos la pieza lista.</p>
+        </section>
+
+        <div class="direct-cta-bar" role="region" aria-label="Consulta rápida por WhatsApp">
+          <p class="direct-cta-text"><strong>¿Querés encargarlo hoy?</strong> Cotizá gratis por WhatsApp con el link de esta guía.</p>
+          <button type="button" class="nav-cta" data-wa-msg="Hola 3DMON, no tengo el archivo STL pero tengo fotos y medidas de lo que necesito imprimir en 3D.">
+            Pedir Presupuesto
+          </button>
+        </div>
+
+        <figure class="article-hero-figure">
+          <img
+            src="/images/blog/modelado-3d-desde-foto.jpg"
+            alt="Pieza plástica rota junto a regla metálica y su reemplazo nuevo diseñado e impreso en 3D en negro mate"
+            width="1200"
+            height="675"
+            loading="eager"
+            decoding="async"
+          />
+        </figure>
+      </header>
+
+      <div class="article-body">
+<p>Mucha gente cree que para mandar a imprimir algo en 3D primero tiene que aprender a usar un programa de ingeniería o conseguir sí o sí el archivo descargado de internet. En la práctica, más de la mitad de los pedidos personalizados arrancan con una foto sacada con el celular, un dibujo en papel o una pieza partida en la mano.</p>
+
+        <h2>Qué casos resolvemos con modelado 3D a medida</h2>
+        <ul>
+          <li><strong>Repuestos rotos o faltantes:</strong> engranajes, trabas, perillas, soportes o tapas que no existen en catálogos online (ver <a href="/blog/repuestos-impresos-en-3d/">repuestos impresos en 3D</a>).</li>
+          <li><strong>Adaptadores y soportes únicos:</strong> bases a medida para sensores, cámaras, routers, herramientas o accesorios del auto que deben calzar en un espacio puntual.</li>
+          <li><strong>Logos, sellos y cortantes propios:</strong> pasar una imagen plana o logotipo de tu marca a volumen 3D listo para imprimir.</li>
+          <li><strong>Modificación de diseños existentes:</strong> agrandar un hueco, reforzar una pared fina o agregar texto a un modelo ya existente.</li>
+        </ul>
+
+        <h2>Cómo sacar buenas fotos para que las medidas salgan exactas</h2>
+        <p>Si no estás en <a href="/blog/impresion-3d-san-juan/">San Juan Capital</a> para acercar la pieza física, podés enviarnos las fotos por WhatsApp siguiendo estos 4 pasos simples y el calce sale perfecto:</p>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="Guía rápida para fotografiar y medir una pieza para modelado 3D">
+          <table>
+            <caption>Checklist de fotos y medidas para cotizar tu diseño 3D a distancia</caption>
+            <thead>
+              <tr>
+                <th>Paso</th>
+                <th>Cómo hacerlo bien</th>
+                <th>Qué evitar</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Paso"><strong>1. Vista plana desde arriba</strong></td>
+                <td data-label="Cómo hacerlo">Apoyá la pieza sobre la mesa al lado de una regla o cinta métrica</td>
+                <td data-label="Qué evitar">Sacar la foto muy inclinada (distorsiona la perspectiva)</td>
+              </tr>
+              <tr>
+                <td data-label="Paso"><strong>2. Vista de perfil y base</strong></td>
+                <td data-label="Cómo hacerlo">Mostrá el espesor, la altura y cómo apoya o encastra abajo</td>
+                <td data-label="Qué evitar">Mandar una sola foto frontal sin ver la parte trasera</td>
+              </tr>
+              <tr>
+                <td data-label="Paso"><strong>3. Medidas críticas anotadas</strong></td>
+                <td data-label="Cómo hacerlo">Anotá diámetro de agujeros, ancho interno y largo total en mm o cm</td>
+                <td data-label="Qué evitar">Medir "a ojo" cuando la pieza va encastrada a presión</td>
+              </tr>
+              <tr>
+                <td data-label="Paso"><strong>4. Contexto de uso</strong></td>
+                <td data-label="Cómo hacerlo">Mostrá una foto del lugar donde va colocada la pieza</td>
+                <td data-label="Qué evitar">Omitir si soporta peso, calor o fricción</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>El diseño se paga una sola vez</h2>
+        <p>Cuando modelamos una pieza mecánica, un cortante o un soporte desde cero, el trabajo de diseño se cotiza por única vez. Si más adelante necesitás otra copia o querés pedir varias unidades de reserva, solo abonás la impresión. Consultá también cómo calculamos ambos ítems en <a href="/blog/precio-presupuesto-impresion-3d/">precio y presupuesto de impresión 3D</a>.</p>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Preguntas Frecuentes</h2>
+          <details class="faq-item">
+            <summary>¿Pueden diseñar una pieza 3D a partir de un dibujo hecho a mano en papel?</summary>
+            <div class="faq-answer"><p>Sí. Un boceto claro con las medidas principales en centímetros o milímetros y una explicación breve suele ser suficiente para piezas funcionales y soportes.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿También modelan personajes o rostros realistas desde fotos?</summary>
+            <div class="faq-answer"><p>Para piezas mecánicas, soportes, logos, cortantes y arquitectura el modelado desde fotos es rápido y preciso. Esculturas orgánicas hiperrealistas requieren escultura artística mucho más costosa, por lo que siempre te asesoramos antes si conviene.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Me envían una imagen previa del diseño 3D antes de imprimirlo?</summary>
+            <div class="faq-answer"><p>Sí. Antes de mandar la pieza a máquina te mostramos capturas del modelo 3D con sus medidas para que apruebes la forma.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Qué pasa si la pieza original está partida en varios pedazos?</summary>
+            <div class="faq-answer"><p>Juntá las partes sobre la mesa junto a una regla para la foto y nosotros reconstruimos la geometría completa, incluso reforzando la zona donde se quebró.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cuánto tiempo demora diseñar e imprimir una pieza desde foto?</summary>
+            <div class="faq-answer"><p>El diseño suele estar listo en 24 a 72 horas según la complejidad, y la impresión demora entre 1 y 3 días hábiles más.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Si estoy en otra provincia igual pueden diseñarme la pieza?</summary>
+            <div class="faq-answer"><p>Sí. Trabajamos a distancia con clientes de toda Argentina guiándolos por WhatsApp para tomar las medidas correctas.</p></div>
+          </details>
+        </section>
+
+        <aside class="cta-box">
+          <h2>Mandanos las fotos y nosotros nos encargamos del diseño 3D</h2>
+          <p>Sacale 2 o 3 fotos a tu pieza o idea junto a una regla y contanos para qué sirve; te decimos si es viable y cuánto cuesta.</p>
+          <div class="cta-actions">
+            <button
+              type="button"
+              class="nav-cta"
+              data-wa-msg="Hola 3DMON, no tengo el archivo STL pero tengo fotos y medidas de lo que necesito imprimir en 3D."
+            >
+              Consultar por WhatsApp
+            </button>
+            <a href="/" class="btn-outline-gold">Conocer Servicios 3DMON</a>
+          </div>
+        </aside>
+
+        <section class="related-reading" aria-labelledby="related-heading">
+          <h2 id="related-heading">Seguir leyendo</h2>
+          <div class="related-grid">
+            <a href="/blog/cortantes-galletitas-3d-medida/" class="related-card">
+              <span class="axis-badge axis-tecnico">Soluciones por Material</span>
+              <h3>Cortantes de galletitas en 3D a medida: usos, limpieza y pedidos</h3>
+              <p>Cómo pedir cortantes y sellos de cookies personalizados para pastelería o cumpleaños, qué cuidados de higiene seguir y cómo ahorrar en combos.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/piezas-3d-resistentes-calor/" class="related-card">
+              <span class="axis-badge axis-tecnico">Soluciones por Material</span>
+              <h3>Piezas 3D resistentes al sol y al calor: qué material conviene pedir</h3>
+              <p>Qué material tenés que pedir si tu pieza va adentro del auto, en el patio o cerca del calor para que no se doble ni pierda firmeza en verano.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/altura-de-capa-impresion/" class="related-card">
+              <span class="axis-badge axis-tecnico">Técnico 3D · Parámetros</span>
+              <h3>Altura de capa en impresión 3D: cómo afecta calidad y fuerza</h3>
+              <p>Entendé la relación exacta entre altura de capa, diámetro de boquilla, resistencia entre capas y costo de fabricación en piezas FDM.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="/logo-solo.png" alt="3DMON" style="height: 40px; margin-bottom: 14px;" />
+        <p>Micropyme de Impresión 3D</p>
+        <p>San Juan, Capital</p>
+        <p>Envíos a todo el país</p>
+      </div>
+      <div class="footer-col">
+        <h4>SERVICIOS</h4>
+        <p>Impresión PLA / PETG</p>
+        <p>Prototipado Rápido</p>
+        <p>Pedidos Mayoristas</p>
+      </div>
+      <div class="footer-col">
+        <h4>GUÍAS Y BLOG</h4>
+        <a href="/blog/">Blog y Guías 3D</a>
+        <a href="/blog/?eje=principiantes">Comprador y Redes</a>
+        <a href="/blog/?eje=tecnico">Soluciones por Material</a>
+        <a href="/blog/?eje=comercial">Servicios y Presupuestos</a>
+      </div>
+      <div class="footer-col">
+        <h4>SEGUINOS</h4>
+        <a href="https://www.instagram.com/3d.mon_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/542644113760" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 3DMON - Laboratorio de Impresión. Todos los derechos reservados.</p>
+      <a
+        href="https://erikwebsite.com/"
+        target="_blank"
+        rel="noopener"
+        title="Diseño y desarrollo web de alta velocidad - Erik Website"
+        class="erik-badge"
+      >
+        <span class="erik-dot" aria-hidden="true"></span>
+        Desarrollo web por <strong>Erik Website</strong>
+      </a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/blog.js"></script>
+</body>
+
+</html>

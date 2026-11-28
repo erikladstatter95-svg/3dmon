@@ -100,5 +100,7 @@
   - Reestructurado `PLAN_SEMANAL_SEO.md` eliminando temas para dueños de impresoras y enfocando los 3 ejes 100% en compradores y empresas.
   - Publicados `10` artículos nuevos (`5` Comerciales con Schema `Service`, `2` Soluciones por Material, `3` Comprador y Redes) + `10` imágenes `1200x675` `< 490 KB` en `public/images/blog/` (8 fotos editoriales nuevas + 2 fotos reales del taller `p4.jpg` y `p1.jpg`).
   - Sincronizados `blog/index.html` (`20` guías activas: `P=7`, `T=5`, `C=8`), `sitemap.xml` + `public/sitemap.xml` (`22` URLs) y `llms.txt` + `public/llms.txt`.
+- [x] **2026-11-28 — Publicación Tanda 3 y Cierre Sprint Fundacional (30 artículos en `/blog/`):**
+  - Publicados los `10` artículos finales 100% comprador + tendencias (`llaveros-nfc-chip-3d`, `productos-3d-para-vender`, `kit-cards-armables-3d`, `impresion-3d-prototipos-pymes`, `impresion-maquetas-arquitectura-3d`, `modelado-3d-desde-foto`, `lamparas-litofania-foto-3d`, `setups-gamer-escritorio-3d`, `objetos-utiles-hogar-3d`, `fidgets-articulados-impresos-3d`), todos con CTA superior, WhatsApp con URL automática y bloque "Seguir leyendo".
+  - Sincronizados `blog/index.html` (`30` guías activas: `P=11`, `T=6`, `C=13`), `sitemap.xml` + `public/sitemap.xml` (`32` URLs) y `llms.txt` + `public/llms.txt`.
 - [ ] **Pendiente Bloque 0 (Acciones en Panel):** Revisar *Managed `robots.txt`* y *Always Use HTTPS* en Cloudflare, limpiar sitemaps WP viejos en GSC/Bing y comprimir `public/portfolio/p1.jpg`..`p9.jpg` (`24,2 MB`).
-- [ ] **Pendiente Sprint Fundacional del Blog (10 artículos restantes):** Tanda 3 (10 sábado 28/11 — 100% comprador/comercial) según matriz actualizada en `PLAN_SEMANAL_SEO.md`.

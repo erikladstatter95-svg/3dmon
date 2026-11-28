@@ -90,17 +90,22 @@ Al existir **0 artículos publicados/indexados** en `/blog/`, durante este lanza
 19. [x] **`[principiantes]`** `/blog/figuras-impresas-en-3d/` — *Main KW:* `impresion 3d figuras` / `figuras impresas en 3d` (`500/mes`: coleccionables, películas, series, anime y accesorios fandom a pedido)
 20. [x] **`[principiantes]`** `/blog/regalos-personalizados-en-3d/` — *Main KW:* `regalos personalizados en 3d` / `llavero spotify 3d` (`50/mes` Bajo `20`: regalos originales con nombre, foto o canción)
 
-### Tanda 3 — Sábado 28/11 (**REESTRUCTURADA 100% COMPRADOR** — 10 artículos: 5 Comercial + 2 Material/Uso + 3 Comprador/Redes)
-21. **`[comercial]`** `/blog/impresion-3d-prototipos-pymes/` — *Main KW:* `impresion 3d prototipos` (`50/mes` · Bajo `25`)
-22. **`[comercial]`** `/blog/impresion-3d-para-empresas/` — *Main KW:* `impresion 3d para empresas` / `empresas impresion 3d` (`50/mes` · Medio `39`)
-23. **`[comercial]`** `/blog/impresion-maquetas-arquitectura-3d/` — *Main KW:* `impresion 3d maquetas` / `maquetas en 3d` (`50/mes` · Bajo `3`)
-24. **`[comercial]`** `/blog/comprar-impresora-vs-encargar/` — *Main KW:* `cuanto sale una impresora 3d` vs encargar piezas (`500/mes`)
-25. **`[comercial]`** `/blog/medallas-trofeos-impresos-3d/` — *Main KW:* `medallas y trofeos en 3d` (torneos, clubes, carreras y eventos)
-26. **`[tecnico]`** `/blog/impresion-3d-multicolor-transparente/` — *Main KW:* `impresion 3d multicolor` / `impresion 3d transparente` (`500/mes` · acabados visuales a pedido)
-27. **`[tecnico]`** `/blog/modelado-3d-desde-foto/` — *Main KW:* `modelado 3d a partir de foto` (cómo te diseñamos e imprimimos una pieza si no tenés el archivo STL)
-28. **`[principiantes]`** `/blog/macetas-impresas-en-3d/` — *Main KW:* `macetas impresas en 3d` (`500/mes` · decoración, suculentas y viveros)
-29. **`[principiantes]`** `/blog/objetos-virales-impresos-3d/` — *Main KW:* tendencias virales de MakerWorld, cine y series para encargar en Argentina
-30. **`[principiantes]`** `/blog/organizador-soportes-escritorio-3d/` — *Main KW:* soportes gamer, auriculares, joysticks y organizadores de escritorio a medida
+### Tanda 3 — Hoy Sábado 28/11 (**COMPLETADA — 100% COMPRADOR + TENDENCIAS** — 10 artículos: 5 Comercial + 1 Material/Uso + 4 Comprador/Redes)
+21. [x] **`[comercial]`** `/blog/llaveros-nfc-chip-3d/` — *Main KW:* `llaveros nfc personalizados` (chip NFC que abre Instagram, menú digital, WiFi o Spotify al acercar el celular; distinto a llaveros tradicionales)
+22. [x] **`[comercial]`** `/blog/productos-3d-para-vender/` — *Main KW:* `negocios y productos impresos en 3d` (catálogo mayorista y productos reales que ya se venden para emprendedores y reventa)
+23. [x] **`[comercial]`** `/blog/impresion-3d-prototipos-pymes/` — *Main KW:* `impresion 3d prototipos` (`50/mes` · Bajo `25`: prototipado rápido y piezas funcionales para PyMEs y empresas)
+24. [x] **`[comercial]`** `/blog/impresion-maquetas-arquitectura-3d/` — *Main KW:* `impresion 3d maquetas` (`50/mes` · Bajo `3`: maquetas a escala para arquitectura, inmobiliarias y estudiantes)
+25. [x] **`[comercial]`** `/blog/kit-cards-armables-3d/` — *Main KW:* `kit cards impresion 3d` (placas planas armables tipo maqueta para regalos, eventos corporativos y souvenirs)
+26. [x] **`[tecnico]`** `/blog/modelado-3d-desde-foto/` — *Main KW:* `modelado 3d a partir de foto` (cómo te diseñamos e imprimimos una pieza a medida sin que tengas el archivo STL)
+27. [x] **`[principiantes]`** `/blog/lamparas-litofania-foto-3d/` — *Main KW:* `lamparas litofania 3d` (lámparas con foto real revelada con luz y veladores temáticos para regalo)
+28. [x] **`[principiantes]`** `/blog/setups-gamer-escritorio-3d/` — *Main KW:* `soportes gamer escritorio 3d` (combos de soportes de joysticks, porta auriculares y organizadores de cables)
+29. [x] **`[principiantes]`** `/blog/objetos-utiles-hogar-3d/` — *Main KW:* `objetos utiles impresos en 3d` (gadgets cotidianos y organización práctica para cocina, baño y casa)
+30. [x] **`[principiantes]`** `/blog/fidgets-articulados-impresos-3d/` — *Main KW:* `fidgets impresos en 3d` (engranajes, clickers y piezas articuladas satisfactorias a pedido)
+
+### Hallazgos de Tendencias (MakerWorld + Corpus Video `ig-viral`, 27/11/2026)
+- **MakerWorld (Modelos en tendencia):** Lightboxes LED multicolor de cine/anime, *Kit Cards* planas armables, fidgets mecánicos *print-in-place* (engranajes planetarios, clickers temáticos de sagas como *Los Juegos del Hambre*), organizadores modulares tipo *Skådis* / *Clean Desk* y llaveros con chip NFC.
+- **Mercado Argentino (Instagram / TikTok / YouTube Shorts):** Mates temáticos con vaso interno apto consumo, lámparas LED / litofanías, soportes *Clean Desk* para joysticks y auriculares, y repuestos/organizadores utilitarios de hogar.
+- **Outliers de video (`yt_dlp` corpus según protocolo `ig-viral`):** Los formatos con mayor tracción (`18x`–`103x` sobre mediana) agrupan *objetos útiles de uso diario*, *fidgets mecánicos satisfactorios* y *gadgets para transformar el escritorio/hogar* — insumo directo para los artículos escritos de Tanda 3.
 
 ---
 

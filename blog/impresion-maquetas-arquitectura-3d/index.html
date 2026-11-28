@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('3dmon_theme') || 'dark';
+      if (savedTheme !== 'light' && savedTheme !== 'dark') savedTheme = 'dark';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+    } catch (e) {}
+  </script>
+
+  <!-- Filtro de Trafico Interno (?soy_erik=1 / ?soy_3dmon=1 / localhost / localStorage) -->
+  <script id="dm-internal-filter">
+    (function () {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik') || p.get('soy_3dmon');
+        if (mode === '1') {
+          localStorage.setItem('dm_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('dm_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('dm_ignore_analytics') === '1'
+        ) {
+          window._dmIgnoreAnalytics = true;
+          window['ga-disable-G-E76DZMT0FL'] = true;
+        }
+        if (mode === '1' || mode === '0') {
+          window.addEventListener('DOMContentLoaded', function () {
+            var b = document.createElement('div');
+            b.style.cssText = 'position:fixed;bottom:20px;right:20px;z-index:99999;background:#0f172a;color:#3D8700;border:1px solid #3D8700;padding:12px 18px;border-radius:10px;font-family:sans-serif;font-size:13px;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,0.5);max-width:340px;';
+            b.textContent = mode === '1'
+              ? 'Filtro Interno Activado: Tus visitas en este navegador ya NO cuentan en GA4.'
+              : 'Filtro Interno Desactivado: Este navegador vuelve a enviar datos a GA4.';
+            document.body.appendChild(b);
+            setTimeout(function () { b.remove(); }, 6000);
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <title>Impresión 3D de maquetas de arquitectura a escala | 3DMON</title>
+  <meta name="description" content="Encargá maquetas de arquitectura impresas en 3D para presentaciones, inmobiliarias y entregas universitarias. Precisión milimétrica y envíos en Argentina." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://3dmon.shop/blog/impresion-maquetas-arquitectura-3d/" />
+  <link rel="icon" type="image/png" href="/logo-solo.png" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="3DMON" />
+  <meta property="og:url" content="https://3dmon.shop/blog/impresion-maquetas-arquitectura-3d/" />
+  <meta property="og:title" content="Impresión 3D de maquetas de arquitectura a escala | 3DMON" />
+  <meta property="og:description" content="Encargá maquetas de arquitectura impresas en 3D para presentaciones, inmobiliarias y entregas universitarias. Precisión milimétrica y envíos en Argentina." />
+  <meta property="og:image" content="https://3dmon.shop/images/blog/impresion-maquetas-arquitectura-3d.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Impresión 3D de maquetas de arquitectura a escala | 3DMON" />
+  <meta name="twitter:description" content="Encargá maquetas de arquitectura impresas en 3D para presentaciones, inmobiliarias y entregas universitarias. Precisión milimétrica y envíos en Argentina." />
+  <meta name="twitter:image" content="https://3dmon.shop/images/blog/impresion-maquetas-arquitectura-3d.jpg" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E76DZMT0FL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    if (!window._dmIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-E76DZMT0FL');
+    }
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://3dmon.shop/blog/impresion-maquetas-arquitectura-3d/#article",
+      "headline": "Impresión 3D de maquetas de arquitectura: rapidez y precisión a escala",
+      "description": "Encargá maquetas de arquitectura impresas en 3D para presentaciones, inmobiliarias y entregas universitarias. Precisión milimétrica y envíos en Argentina.",
+      "inLanguage": "es-AR",
+      "mainEntityOfPage": "https://3dmon.shop/blog/impresion-maquetas-arquitectura-3d/",
+      "datePublished": "2026-11-28T15:40:00-03:00",
+      "dateModified": "2026-11-28T15:40:00-03:00",
+      "author": {
+        "@type": "Organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/"
+      },
+      "publisher": {
+        "@type": "LocalBusiness",
+        "@id": "https://3dmon.shop/#organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://3dmon.shop/logo-main.png"
+        }
+      },
+      "image": "https://3dmon.shop/images/blog/impresion-maquetas-arquitectura-3d.jpg",
+      "breadcrumb": {
+        "@id": "https://3dmon.shop/blog/impresion-maquetas-arquitectura-3d/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://3dmon.shop/blog/impresion-maquetas-arquitectura-3d/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://3dmon.shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://3dmon.shop/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Maquetas de arquitectura en 3D",
+          "item": "https://3dmon.shop/blog/impresion-maquetas-arquitectura-3d/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://3dmon.shop/blog/impresion-maquetas-arquitectura-3d/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Desde qué programas puedo exportar mi proyecto para imprimir la maqueta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Podés exportar a STL u OBJ desde SketchUp, Revit, ArchiCAD, Rhino, AutoCAD 3D o Blender. Si tenés dudas con la exportación, te guiamos paso a paso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si mi archivo de SketchUp tiene errores o caras abiertas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Revisamos la malla antes de presupuestar y te indicamos si requiere limpieza o engrosado de paredes finas para que imprima sólido."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Con cuánta anticipación debo encargar una maqueta de arquitectura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las maquetas suelen llevar varias horas de impresión y armado por partes; recomendamos consultar al menos 7 a 12 días antes de tu presentación o entrega."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se pueden hacer maquetas con partes desmontables para ver los ambientes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Es uno de los formatos más pedidos: dividimos planta baja, planta alta y cubierta para mostrar el interior."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Imprimen mobiliario, arbolitos y autos a escala?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, podemos incluir vegetación esquemática, vehículos y mobiliario acorde a la escala de tu maqueta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Envían maquetas terminadas a otras provincias?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Las embalamos por módulos protegidos con espuma y caja rígida para que lleguen intactas a destino."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://3dmon.shop/blog/impresion-maquetas-arquitectura-3d/#service",
+      "name": "Impresión 3D de maquetas arquitectónicas a escala",
+      "description": "Fabricación de maquetas de arquitectura, urbanismo e inmobiliarias impresas en 3D en Argentina.",
+      "serviceType": "Impresión 3D a medida",
+      "areaServed": "Argentina",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://3dmon.shop/#organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/",
+        "telephone": "+542644113760"
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/blog.css" />
+</head>
+
+<body>
+  <header class="main-header">
+    <a href="/" class="header-brand" aria-label="3DMON Inicio">
+      <img src="/logo-solo.png" alt="3DMON Logo" class="header-logo" />
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="/#servicios" class="nav-anchor-link">Cómo Trabajamos</a>
+      <a href="/#proyectos" class="nav-anchor-link">Portafolio</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Cambiar entre modo claro y oscuro">
+        <span class="theme-opt theme-opt-light">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <span class="theme-label">Modo Claro</span>
+        </span>
+        <span class="theme-opt theme-opt-dark">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span class="theme-label">Modo Oscuro</span>
+        </span>
+      </button>
+      <a href="https://wa.me/542644113760" class="nav-cta" target="_blank" rel="noopener noreferrer">
+        Pedí tu Presupuesto
+      </a>
+    </nav>
+  </header>
+
+  <main class="article-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Inicio</a>
+      <span aria-hidden="true">/</span>
+      <a href="/blog/">Blog</a>
+      <span aria-hidden="true">/</span>
+      <span>Maquetas de arquitectura en 3D</span>
+    </nav>
+
+    <article>
+      <header>
+        <div class="article-meta-row">
+          <span class="axis-badge axis-comercial">Comercial y Servicios</span>
+          <span>Actualizado 28 de noviembre de 2026 · 5 min de lectura</span>
+        </div>
+
+        <h1 class="article-title">Impresión 3D de maquetas de arquitectura: rapidez y precisión a escala</h1>
+
+        <section class="direct-answer" aria-label="Respuesta directa">
+          <p class="direct-answer-label">Respuesta Directa</p>
+          <p>La <strong>impresión 3D de maquetas de arquitectura</strong> transforma tus planos digitales en modelos físicos exactos a escala, con muros limpios, cubiertas complejas y detalles repetitivos sin semanas de corte manual. En 3DMON imprimimos maquetas para estudios, inmobiliarias y entregas universitarias en blanco mate o multicolor con envíos nacionales.</p>
+        </section>
+
+        <div class="direct-cta-bar" role="region" aria-label="Consulta rápida por WhatsApp">
+          <p class="direct-cta-text"><strong>¿Querés encargarlo hoy?</strong> Cotizá gratis por WhatsApp con el link de esta guía.</p>
+          <button type="button" class="nav-cta" data-wa-msg="Hola 3DMON, quiero cotizar la impresión 3D de una maqueta de arquitectura.">
+            Pedir Presupuesto
+          </button>
+        </div>
+
+        <figure class="article-hero-figure">
+          <img
+            src="/images/blog/impresion-maquetas-arquitectura-3d.jpg"
+            alt="Maqueta arquitectónica blanca impresa en 3D con detalles geométricos limpios sobre base oscura iluminada"
+            width="1200"
+            height="675"
+            loading="eager"
+            decoding="async"
+          />
+        </figure>
+      </header>
+
+      <div class="article-body">
+<p>Quien haya armado una maqueta de arquitectura a mano con cartón pluma, madera balsa y trincheta sabe las noches sin dormir que implica, sobre todo cuando hay techos inclinados, pérgolas, escaleras o edificios de varios pisos. Hoy los estudios de arquitectura, desarrolladores inmobiliarios y estudiantes avanzados pasan directo del modelo digital (SketchUp, Revit, Rhino o ArchiCAD) a una maqueta impresa en 3D con terminación limpia y profesional.</p>
+
+        <h2>Ventajas de imprimir tu maqueta en 3D frente al armado manual</h2>
+        <ul>
+          <li><strong>Fidelidad geométrica total:</strong> curvas orgánicas, fachadas caladas, desniveles de terreno y voladizos salen exactos al plano sin cortes chuecos.</li>
+          <li><strong>Plantas desmontables por piso:</strong> podemos imprimir los niveles separados para que levantes el techo y muestres la distribución interior al cliente o al jurado.</li>
+          <li><strong>Estética minimalista profesional:</strong> el PLA blanco mate, gris claro o hueso resalta luces y sombras mucho mejor que el cartón pegado.</li>
+          <li><strong>Múltiples copias iguales:</strong> si una inmobiliaria necesita 3 o 4 maquetas para distintos puntos de venta, salen idénticas.</li>
+        </ul>
+
+        <h2>Escalas y tipos de maquetas más solicitados</h2>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="Tipos de maquetas arquitectónicas impresas en 3D y escalas habituales">
+          <table>
+            <caption>Guía orientativa de escalas y formatos de maquetas 3D</caption>
+            <thead>
+              <tr>
+                <th>Tipo de proyecto</th>
+                <th>Escala habitual</th>
+                <th>Formato recomendado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Proyecto"><strong>Vivienda unifamiliar</strong></td>
+                <td data-label="Escala">1:50 o 1:100</td>
+                <td data-label="Formato">Niveles desmontables para mostrar interiores</td>
+              </tr>
+              <tr>
+                <td data-label="Proyecto"><strong>Edificio o desarrollo inmobiliario</strong></td>
+                <td data-label="Escala">1:100 o 1:200</td>
+                <td data-label="Formato">Volumetría exterior detallada en blanco mate y base oscura</td>
+              </tr>
+              <tr>
+                <td data-label="Proyecto"><strong>Masterplan o urbanismo</strong></td>
+                <td data-label="Escala">1:500 o 1:1000</td>
+                <td data-label="Formato">Bloques de contexto + proyecto principal destacado en color</td>
+              </tr>
+              <tr>
+                <td data-label="Proyecto"><strong>Detalle constructivo</strong></td>
+                <td data-label="Escala">1:10 o 1:20</td>
+                <td data-label="Formato">Corte de nudo estructural, pérgola o fachada</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Cómo preparar tu archivo desde SketchUp o Revit</h2>
+        <p>Un detalle importante: los archivos pensados solo para renderizar suelen tener paredes de espesor cero (caras sueltas) o ventanas demasiado finas para escala 1:100. Antes de imprimir, en 3DMON revisamos que los muros tengan el espesor mínimo imprimible para la escala que elegiste y te avisamos si hace falta simplificar algún barral o baranda antes de pasar a máquina.</p>
+        <p>Si trabajás en otra provincia o necesitás coordinar una entrega urgente en Cuyo, consultá nuestros plazos en <a href="/blog/servicio-impresion-3d-argentina/">servicio de impresión 3D en Argentina</a> o <a href="/blog/impresion-3d-san-juan/">impresión 3D en San Juan Capital</a>.</p>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Preguntas Frecuentes</h2>
+          <details class="faq-item">
+            <summary>¿Desde qué programas puedo exportar mi proyecto para imprimir la maqueta?</summary>
+            <div class="faq-answer"><p>Podés exportar a STL u OBJ desde SketchUp, Revit, ArchiCAD, Rhino, AutoCAD 3D o Blender. Si tenés dudas con la exportación, te guiamos paso a paso.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Qué pasa si mi archivo de SketchUp tiene errores o caras abiertas?</summary>
+            <div class="faq-answer"><p>Revisamos la malla antes de presupuestar y te indicamos si requiere limpieza o engrosado de paredes finas para que imprima sólido.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Con cuánta anticipación debo encargar una maqueta de arquitectura?</summary>
+            <div class="faq-answer"><p>Las maquetas suelen llevar varias horas de impresión y armado por partes; recomendamos consultar al menos 7 a 12 días antes de tu presentación o entrega.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Se pueden hacer maquetas con partes desmontables para ver los ambientes?</summary>
+            <div class="faq-answer"><p>Sí. Es uno de los formatos más pedidos: dividimos planta baja, planta alta y cubierta para mostrar el interior.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Imprimen mobiliario, arbolitos y autos a escala?</summary>
+            <div class="faq-answer"><p>Sí, podemos incluir vegetación esquemática, vehículos y mobiliario acorde a la escala de tu maqueta.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Envían maquetas terminadas a otras provincias?</summary>
+            <div class="faq-answer"><p>Sí. Las embalamos por módulos protegidos con espuma y caja rígida para que lleguen intactas a destino.</p></div>
+          </details>
+        </section>
+
+        <aside class="cta-box">
+          <h2>Llegá a tu presentación o entrega con una maqueta impecable</h2>
+          <p>Mandanos tu modelo 3D o capturas del proyecto indicando la escala deseada y la fecha límite para cotizarte en el día.</p>
+          <div class="cta-actions">
+            <button
+              type="button"
+              class="nav-cta"
+              data-wa-msg="Hola 3DMON, quiero cotizar la impresión 3D de una maqueta de arquitectura."
+            >
+              Consultar por WhatsApp
+            </button>
+            <a href="/" class="btn-outline-gold">Conocer Servicios 3DMON</a>
+          </div>
+        </aside>
+
+        <section class="related-reading" aria-labelledby="related-heading">
+          <h2 id="related-heading">Seguir leyendo</h2>
+          <div class="related-grid">
+            <a href="/blog/llaveros-nfc-chip-3d/" class="related-card">
+              <span class="axis-badge axis-comercial">Comercial y Servicios</span>
+              <h3>Llaveros NFC impresos en 3D: qué son y cómo pedirlos con tu link</h3>
+              <p>Llaveros personalizados con chip NFC encapsulado que abren tu Instagram, menú, WiFi o catálogo al acercar el celular sin usar QR.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/productos-3d-para-vender/" class="related-card">
+              <span class="axis-badge axis-comercial">Comercial y Servicios</span>
+              <h3>Productos impresos en 3D que más se venden: ideas para emprender o revender</h3>
+              <p>Qué artículos impresos en 3D rotan más rápido en tiendas, ferias y redes sociales, y cómo tercerizar la producción por mayor con 3DMON.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/kit-cards-armables-3d/" class="related-card">
+              <span class="axis-badge axis-comercial">Comercial y Servicios</span>
+              <h3>Kit Cards armables en 3D: maquetas planas para regalos y eventos</h3>
+              <p>Tarjetas planas impresas en 3D cuyas piezas se desprenden y encastran a mano sin pegamento: el furor viral para souvenirs, regalos y kits corporativos.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="/logo-solo.png" alt="3DMON" style="height: 40px; margin-bottom: 14px;" />
+        <p>Micropyme de Impresión 3D</p>
+        <p>San Juan, Capital</p>
+        <p>Envíos a todo el país</p>
+      </div>
+      <div class="footer-col">
+        <h4>SERVICIOS</h4>
+        <p>Impresión PLA / PETG</p>
+        <p>Prototipado Rápido</p>
+        <p>Pedidos Mayoristas</p>
+      </div>
+      <div class="footer-col">
+        <h4>GUÍAS Y BLOG</h4>
+        <a href="/blog/">Blog y Guías 3D</a>
+        <a href="/blog/?eje=principiantes">Comprador y Redes</a>
+        <a href="/blog/?eje=tecnico">Soluciones por Material</a>
+        <a href="/blog/?eje=comercial">Servicios y Presupuestos</a>
+      </div>
+      <div class="footer-col">
+        <h4>SEGUINOS</h4>
+        <a href="https://www.instagram.com/3d.mon_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/542644113760" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 3DMON - Laboratorio de Impresión. Todos los derechos reservados.</p>
+      <a
+        href="https://erikwebsite.com/"
+        target="_blank"
+        rel="noopener"
+        title="Diseño y desarrollo web de alta velocidad - Erik Website"
+        class="erik-badge"
+      >
+        <span class="erik-dot" aria-hidden="true"></span>
+        Desarrollo web por <strong>Erik Website</strong>
+      </a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/blog.js"></script>
+</body>
+
+</html>
