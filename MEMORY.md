@@ -103,4 +103,8 @@
 - [x] **2026-11-28 — Publicación Tanda 3 y Cierre Sprint Fundacional (30 artículos en `/blog/`):**
   - Publicados los `10` artículos finales 100% comprador + tendencias (`llaveros-nfc-chip-3d`, `productos-3d-para-vender`, `kit-cards-armables-3d`, `impresion-3d-prototipos-pymes`, `impresion-maquetas-arquitectura-3d`, `modelado-3d-desde-foto`, `lamparas-litofania-foto-3d`, `setups-gamer-escritorio-3d`, `objetos-utiles-hogar-3d`, `fidgets-articulados-impresos-3d`), todos con CTA superior, WhatsApp con URL automática y bloque "Seguir leyendo".
   - Sincronizados `blog/index.html` (`30` guías activas: `P=11`, `T=6`, `C=13`), `sitemap.xml` + `public/sitemap.xml` (`32` URLs) y `llms.txt` + `public/llms.txt`.
-- [ ] **Pendiente Bloque 0 (Acciones en Panel):** Revisar *Managed `robots.txt`* y *Always Use HTTPS* en Cloudflare, limpiar sitemaps WP viejos en GSC/Bing y comprimir `public/portfolio/p1.jpg`..`p9.jpg` (`24,2 MB`).
+- [x] **2026-11-29 — Comando Dominical + Saneamiento Bloque 0 (Portafolio + Sitemaps):**
+  - Comprimidas las 9 fotos de `public/portfolio/p1.jpg`..`p9.jpg` (`24,2 MB` -> `< 2,5 MB`, >90% ahorro para LCP móvil).
+  - Eliminados sitemaps heredados de WordPress (`product-sitemap.xml`, `sitemap_index.xml`) en GSC y Bing Webmaster Tools dejando únicamente `https://3dmon.shop/sitemap.xml`.
+  - Programada Semana 2 (Lunes 30/11 a Sábado 05/12, 5 artículos/día, 0 Boost por maduración `< 14d`, con 3 artículos navideños adelantados al lunes 30/11).
+- [ ] **Pendiente en Panel Cloudflare (manual del dueño):** Verificar *Always Use HTTPS* y revisar interruptor *Managed `robots.txt`* en AI Crawl Control si se desea permitir bots de entrenamiento además de los de búsqueda.

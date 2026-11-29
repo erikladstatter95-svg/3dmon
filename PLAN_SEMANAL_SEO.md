@@ -60,6 +60,69 @@
 | **GA4 (`properties/513929397`, `G-E76DZMT0FL`)** | **Conectado OK (28d):** `Direct` `39` u. · `Organic Search` `11` u. · **`AI Assistant` `5` u. (`100%` eng.)** · `Organic Social` `4` u. | `304404800` era el Account ID; eventos nuevos (`generate_lead`, `whatsapp_click`, `faq_expand`, `article_read_75`) ya en código |
 | **SerpBear Local** | **Activo: `12` keywords sincronizadas (`3dmon.shop`)** | `SC_3dmon.shop.json` cacheado (`31` registros 30d); 0 canibalizaciones |
 
+### Auditoría Dominical — 29 de Noviembre de 2026 (Post-Sprint 30 Artículos)
+
+| Indicador Clave (KPI) | Estado Medido (29/11/2026) | Variación y Diagnóstico |
+| :--- | :--- | :--- |
+| **Inventario Activo** | `32` URLs en `sitemap.xml` · `30` artículos en `/blog/` (`11` P / `6` T / `13` C) | Sprint fundacional 10+10+10 completado al 100% con CTA superior + WhatsApp con URL + Seguir leyendo |
+| **GSC (`sc-domain:3dmon.shop`)** | `28d`: `9` clics · `344` impr · Pos. `6.0` (`90d`: `51` clics · `1.161` impr) | `sitemap.xml` ya leído con **`32` URLs enviadas (`0` errores)**. Líderes: `impresion 3d san juan` (Pos `3.1`), `3d san juan` (Pos `4.5`), `impresiones 3d san juan` (Pos `5.9`). Siguen colgados `product-sitemap.xml` y `sitemap_index.xml` heredados de WP. |
+| **Bing Webmaster Tools** | `InIndex: 4` · **Rastreadas 7d: `26`** · `28d`: `23` impr (`+6` vs 26/11) | Ya registró clics en consultas clave: `costo de impresion 3d en argentina` (**Pos #2**), `se puede bajar stl de makeword3d sin tener bambulad` (**Pos #2**), `que es el filamento pla` (**Pos #5**). |
+| **GA4 (`properties/513929397`)** | `Direct` `70` u. · `Organic Search` `10` u. · **`AI Assistant` (`chatgpt.com`) `5` u. (`100%` eng.)** | Eventos nuevos verificados en producción: **`generate_lead: 2`**, **`whatsapp_click: 2`**, `faq_expand: 5`, `article_read_75: 4`. |
+| **SerpBear Local** | `12/12` en Top 100 | `#3 impresion 3d san juan`, `#9 impresión en 3d cerca de mi`, `#10 impresiones 3d por mayor`. |
+| **Política de Boost esta semana** | **NO aplica Boost (0 URLs >= 14 días)** | Los 30 artículos tienen 1 a 3 días; recién a partir del **10–13 de diciembre** aplicará la primera cirugía de Boost. |
+
+---
+
+## 3B. Plan de Ataque Semana 2 (Lunes 30/11 a Sábado 05/12 — 5 Artículos/Día = 30 Nuevos)
+
+- **Objetivo:** Ganar volumen transaccional y cobertura nacional pasando de **30 a 60 artículos activos** (100% enfoque comprador, temporada Navidad/Diciembre, productos de alta demanda y geo-landings de ciudades argentinas con `500/mes`).
+- **Interlinking semanal obligatorio (3 URLs comerciales destino):**
+  1. `https://3dmon.shop/blog/precio-presupuesto-impresion-3d/`
+  2. `https://3dmon.shop/blog/impresion-3d-mercado-libre/`
+  3. `https://3dmon.shop/blog/servicio-impresion-3d-argentina/`
+
+### Lunes 30/11 (5 artículos — Especial Navidad + Productos `500/mes`)
+- [ ] **`[principiantes]`** `/blog/adornos-regalos-navidad-3d/` — adornos navideños, esferas con nombre, arbolitos y pesebres en 3D
+- [ ] **`[comercial]`** `/blog/regalos-navidad-personalizados-3d/` — regalos originales de Navidad y amigo invisible personalizados en 3D
+- [ ] **`[comercial]`** `/blog/cortantes-navidad-galletitas-3d/` — cortantes de galletitas navideñas en 3D (combos pastelería y ferias)
+- [ ] **`[principiantes]`** `/blog/macetas-impresas-en-3d/` — `macetas impresas en 3d` (`500/mes`)
+- [ ] **`[comercial]`** `/blog/llaveros-con-nombre-3d/` — `llaveros con nombre 3d` (`500/mes`, regalos y mochilas)
+
+### Martes 01/12 (5 artículos — Resina para compradores, B2B y Geo Centro)
+- [ ] **`[tecnico]`** `/blog/resina-vs-filamento-cual-pedir/` — `impresion 3d resina` (`5.000/mes`, enfoque comprador: cuándo elegir cada uno)
+- [ ] **`[comercial]`** `/blog/impresion-3d-cordoba-envios/` — `impresiones 3d cordoba` (`500/mes`)
+- [ ] **`[comercial]`** `/blog/impresion-3d-santa-fe/` — `impresion 3d santa fe` (`500/mes` · Medio `35`)
+- [ ] **`[comercial]`** `/blog/impresion-3d-para-empresas/` — `impresion 3d para empresas` (`50/mes`)
+- [ ] **`[principiantes]`** `/blog/cuadros-relieve-impresion-3d/` — `cuadros impresion 3d` (`50/mes` · Bajo `23`)
+
+### Miércoles 02/12 (5 artículos — Geo-landings `500/mes` + Deportes y Eventos)
+- [ ] **`[comercial]`** `/blog/impresion-3d-mar-del-plata/` — `impresion 3d mar del plata` (`500/mes`)
+- [ ] **`[comercial]`** `/blog/impresion-3d-neuquen-envios/` — `impresion 3d neuquen` (`500/mes`)
+- [ ] **`[comercial]`** `/blog/impresion-3d-bahia-blanca/` — `impresion 3d bahia blanca` (`500/mes` · Bajo `22`)
+- [ ] **`[comercial]`** `/blog/medallas-trofeos-impresos-3d/` — `medallas y trofeos en 3d` (torneos, maratones y clubes)
+- [ ] **`[principiantes]`** `/blog/maquetas-estadios-futbol-3d/` — `maquetas 3d estadios de futbol`
+
+### Jueves 03/12 (5 artículos — Acabados `500/mes`, Cultura Argentina y Eventos)
+- [ ] **`[principiantes]`** `/blog/mates-personalizados-en-3d/` — mates temáticos con vaso interno apto consumo
+- [ ] **`[tecnico]`** `/blog/impresion-3d-multicolor-acabados/` — `impresion 3d multicolor` (`500/mes`)
+- [ ] **`[tecnico]`** `/blog/impresion-3d-transparente-usos/` — `impresion 3d transparente` (`500/mes`)
+- [ ] **`[comercial]`** `/blog/impresion-3d-piezas-grandes/` — `impresion 3d grande` / piezas grandes en partes (`500/mes`)
+- [ ] **`[comercial]`** `/blog/toppers-tortas-impresos-3d/` — toppers personalizados para tortas y mesas dulces
+
+### Viernes 04/12 (5 artículos — Nichos de alto margen)
+- [ ] **`[comercial]`** `/blog/repuestos-autos-impresos-3d/` — `repuestos de autos impresos en 3d` (`50/mes`, cabina y clips)
+- [ ] **`[principiantes]`** `/blog/accesorios-cosplay-impresos-3d/` — cascos, máscaras y props de películas/series a medida
+- [ ] **`[principiantes]`** `/blog/miniaturas-juegos-mesa-3d/` — `impresion miniaturas 3d` (`50/mes`, torres de dados y rol)
+- [ ] **`[comercial]`** `/blog/comprar-impresora-vs-encargar/` — conviene comprar impresora 3D o encargar tus piezas
+- [ ] **`[tecnico]`** `/blog/materiales-impresion-3d-guia/` — `de que material son las impresiones 3d` (`50/mes` · Bajo `13`)
+
+### Sábado 05/12 (5 artículos — Expansión Regional + Emprendedores)
+- [ ] **`[comercial]`** `/blog/impresion-3d-buenos-aires/` — `impresion 3d buenos aires` (`50/mes` · Medio `34`)
+- [ ] **`[comercial]`** `/blog/impresion-3d-mendoza-cuyo/` — impresión 3D para Mendoza y Cuyo con envío rápido desde San Juan
+- [ ] **`[comercial]`** `/blog/sellos-personalizados-impresos-3d/` — sellos 3D para cerámica, jabones, masa y packaging
+- [ ] **`[principiantes]`** `/blog/porta-sahumerios-decoracion-3d/` — decoración moderna en 3D: floreros nórdicos y porta sahumerios
+- [ ] **`[comercial]`** `/blog/impresion-3d-merchandising-eventos/` — merchandising 3D y regalos empresariales de fin de año
+
 ---
 
 ## 4. Sprint Fundacional del Blog: Matriz Cerrada de 30 Artículos (6 CSVs = 827 Keywords Únicas)
