@@ -81,12 +81,12 @@
   2. `https://3dmon.shop/blog/impresion-3d-mercado-libre/`
   3. `https://3dmon.shop/blog/servicio-impresion-3d-argentina/`
 
-### Lunes 30/11 (5 artículos — Especial Navidad + Productos `500/mes`)
-- [ ] **`[principiantes]`** `/blog/adornos-regalos-navidad-3d/` — adornos navideños, esferas con nombre, arbolitos y pesebres en 3D
-- [ ] **`[comercial]`** `/blog/regalos-navidad-personalizados-3d/` — regalos originales de Navidad y amigo invisible personalizados en 3D
-- [ ] **`[comercial]`** `/blog/cortantes-navidad-galletitas-3d/` — cortantes de galletitas navideñas en 3D (combos pastelería y ferias)
-- [ ] **`[principiantes]`** `/blog/macetas-impresas-en-3d/` — `macetas impresas en 3d` (`500/mes`)
-- [ ] **`[comercial]`** `/blog/llaveros-con-nombre-3d/` — `llaveros con nombre 3d` (`500/mes`, regalos y mochilas)
+### Lunes 30/11 (**COMPLETADA** — Especial Navidad + Productos `500/mes`)
+- [x] **`[principiantes]`** `/blog/adornos-regalos-navidad-3d/` — adornos navideños, esferas con nombre, arbolitos y pesebres en 3D
+- [x] **`[comercial]`** `/blog/regalos-navidad-personalizados-3d/` — regalos originales de Navidad y amigo invisible personalizados en 3D
+- [x] **`[comercial]`** `/blog/cortantes-navidad-galletitas-3d/` — cortantes de galletitas navideñas en 3D (combos pastelería y ferias)
+- [x] **`[principiantes]`** `/blog/macetas-impresas-en-3d/` — `macetas impresas en 3d` (`500/mes`)
+- [x] **`[comercial]`** `/blog/llaveros-con-nombre-3d/` — `llaveros con nombre 3d` (`500/mes`, regalos y mochilas)
 
 ### Martes 01/12 (5 artículos — Resina para compradores, B2B y Geo Centro)
 - [ ] **`[tecnico]`** `/blog/resina-vs-filamento-cual-pedir/` — `impresion 3d resina` (`5.000/mes`, enfoque comprador: cuándo elegir cada uno)

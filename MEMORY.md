@@ -107,4 +107,7 @@
   - Comprimidas las 9 fotos de `public/portfolio/p1.jpg`..`p9.jpg` (`24,2 MB` -> `< 2,5 MB`, >90% ahorro para LCP móvil).
   - Eliminados sitemaps heredados de WordPress (`product-sitemap.xml`, `sitemap_index.xml`) en GSC y Bing Webmaster Tools dejando únicamente `https://3dmon.shop/sitemap.xml`.
   - Programada Semana 2 (Lunes 30/11 a Sábado 05/12, 5 artículos/día, 0 Boost por maduración `< 14d`, con 3 artículos navideños adelantados al lunes 30/11).
+- [x] **2026-11-30 — Semana 2 Lunes (5 artículos: Especial Navidad + Productos `500/mes` -> 35 guías totales):**
+  - Publicados `adornos-regalos-navidad-3d`, `regalos-navidad-personalizados-3d`, `cortantes-navidad-galletitas-3d`, `macetas-impresas-en-3d` y `llaveros-con-nombre-3d` con interlinking semanal hacia `/blog/precio-presupuesto-impresion-3d/`, `/blog/impresion-3d-mercado-libre/` y `/blog/servicio-impresion-3d-argentina/`.
+  - Sincronizados `blog/index.html` (`35` guías: `P=13`, `T=6`, `C=16`), `sitemap.xml` + `public/sitemap.xml` (`37` URLs) y `llms.txt` + `public/llms.txt`.
 - [ ] **Pendiente en Panel Cloudflare (manual del dueño):** Verificar *Always Use HTTPS* y revisar interruptor *Managed `robots.txt`* en AI Crawl Control si se desea permitir bots de entrenamiento además de los de búsqueda.
