@@ -110,4 +110,7 @@
 - [x] **2026-11-30 — Semana 2 Lunes (5 artículos: Especial Navidad + Productos `500/mes` -> 35 guías totales):**
   - Publicados `adornos-regalos-navidad-3d`, `regalos-navidad-personalizados-3d`, `cortantes-navidad-galletitas-3d`, `macetas-impresas-en-3d` y `llaveros-con-nombre-3d` con interlinking semanal hacia `/blog/precio-presupuesto-impresion-3d/`, `/blog/impresion-3d-mercado-libre/` y `/blog/servicio-impresion-3d-argentina/`.
   - Sincronizados `blog/index.html` (`35` guías: `P=13`, `T=6`, `C=16`), `sitemap.xml` + `public/sitemap.xml` (`37` URLs) y `llms.txt` + `public/llms.txt`.
+- [x] **2026-12-01 — Semana 2 Martes (5 artículos: Resina comprador, Geo Córdoba/Santa Fe, B2B Empresas, Cuadros 3D -> 40 guías totales):**
+  - Publicados `resina-vs-filamento-cual-pedir`, `impresion-3d-cordoba-envios`, `impresion-3d-santa-fe`, `impresion-3d-para-empresas` y `cuadros-relieve-impresion-3d` (1 imagen generada + 4 fotos reales del taller `p2`, `p3`, `p7`, `p6` procesadas a `1200x675` por `503` temporal del generador).
+  - Sincronizados `blog/index.html` (`40` guías: `P=14`, `T=7`, `C=19`), `sitemap.xml` + `public/sitemap.xml` (`42` URLs) y `llms.txt` + `public/llms.txt`.
 - [ ] **Pendiente en Panel Cloudflare (manual del dueño):** Verificar *Always Use HTTPS* y revisar interruptor *Managed `robots.txt`* en AI Crawl Control si se desea permitir bots de entrenamiento además de los de búsqueda.

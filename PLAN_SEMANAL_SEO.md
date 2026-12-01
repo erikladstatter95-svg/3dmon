@@ -88,12 +88,12 @@
 - [x] **`[principiantes]`** `/blog/macetas-impresas-en-3d/` — `macetas impresas en 3d` (`500/mes`)
 - [x] **`[comercial]`** `/blog/llaveros-con-nombre-3d/` — `llaveros con nombre 3d` (`500/mes`, regalos y mochilas)
 
-### Martes 01/12 (5 artículos — Resina para compradores, B2B y Geo Centro)
-- [ ] **`[tecnico]`** `/blog/resina-vs-filamento-cual-pedir/` — `impresion 3d resina` (`5.000/mes`, enfoque comprador: cuándo elegir cada uno)
-- [ ] **`[comercial]`** `/blog/impresion-3d-cordoba-envios/` — `impresiones 3d cordoba` (`500/mes`)
-- [ ] **`[comercial]`** `/blog/impresion-3d-santa-fe/` — `impresion 3d santa fe` (`500/mes` · Medio `35`)
-- [ ] **`[comercial]`** `/blog/impresion-3d-para-empresas/` — `impresion 3d para empresas` (`50/mes`)
-- [ ] **`[principiantes]`** `/blog/cuadros-relieve-impresion-3d/` — `cuadros impresion 3d` (`50/mes` · Bajo `23`)
+### Martes 01/12 (**COMPLETADA** — Resina comprador, B2B y Geo Centro)
+- [x] **`[tecnico]`** `/blog/resina-vs-filamento-cual-pedir/` — `impresion 3d resina` (`5.000/mes`, enfoque comprador: cuándo elegir cada uno)
+- [x] **`[comercial]`** `/blog/impresion-3d-cordoba-envios/` — `impresiones 3d cordoba` (`500/mes`)
+- [x] **`[comercial]`** `/blog/impresion-3d-santa-fe/` — `impresion 3d santa fe` (`500/mes` · Medio `35`)
+- [x] **`[comercial]`** `/blog/impresion-3d-para-empresas/` — `impresion 3d para empresas` (`50/mes`, merchandising corporativo y eventos B2B)
+- [x] **`[principiantes]`** `/blog/cuadros-relieve-impresion-3d/` — `cuadros impresion 3d` (`50/mes` · Bajo `23`)
 
 ### Miércoles 02/12 (5 artículos — Geo-landings `500/mes` + Deportes y Eventos)
 - [ ] **`[comercial]`** `/blog/impresion-3d-mar-del-plata/` — `impresion 3d mar del plata` (`500/mes`)

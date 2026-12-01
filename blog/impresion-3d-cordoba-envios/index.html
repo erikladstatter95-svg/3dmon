@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('3dmon_theme') || 'dark';
+      if (savedTheme !== 'light' && savedTheme !== 'dark') savedTheme = 'dark';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+    } catch (e) {}
+  </script>
+
+  <!-- Filtro de Trafico Interno (?soy_erik=1 / ?soy_3dmon=1 / localhost / localStorage) -->
+  <script id="dm-internal-filter">
+    (function () {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik') || p.get('soy_3dmon');
+        if (mode === '1') {
+          localStorage.setItem('dm_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('dm_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('dm_ignore_analytics') === '1'
+        ) {
+          window._dmIgnoreAnalytics = true;
+          window['ga-disable-G-E76DZMT0FL'] = true;
+        }
+        if (mode === '1' || mode === '0') {
+          window.addEventListener('DOMContentLoaded', function () {
+            var b = document.createElement('div');
+            b.style.cssText = 'position:fixed;bottom:20px;right:20px;z-index:99999;background:#0f172a;color:#3D8700;border:1px solid #3D8700;padding:12px 18px;border-radius:10px;font-family:sans-serif;font-size:13px;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,0.5);max-width:340px;';
+            b.textContent = mode === '1'
+              ? 'Filtro Interno Activado: Tus visitas en este navegador ya NO cuentan en GA4.'
+              : 'Filtro Interno Desactivado: Este navegador vuelve a enviar datos a GA4.';
+            document.body.appendChild(b);
+            setTimeout(function () { b.remove(); }, 6000);
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <title>Impresiones 3D para Córdoba a pedido y por mayor | 3DMON</title>
+  <meta name="description" content="¿Buscás impresiones 3D en Córdoba a pedido, repuestos o llaveros por mayor? En 3DMON fabricamos sin mínimos y enviamos rápido desde San Juan." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://3dmon.shop/blog/impresion-3d-cordoba-envios/" />
+  <link rel="icon" type="image/png" href="/logo-solo.png" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="3DMON" />
+  <meta property="og:url" content="https://3dmon.shop/blog/impresion-3d-cordoba-envios/" />
+  <meta property="og:title" content="Impresiones 3D para Córdoba a pedido y por mayor | 3DMON" />
+  <meta property="og:description" content="¿Buscás impresiones 3D en Córdoba a pedido, repuestos o llaveros por mayor? En 3DMON fabricamos sin mínimos y enviamos rápido desde San Juan." />
+  <meta property="og:image" content="https://3dmon.shop/images/blog/impresion-3d-cordoba-envios.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Impresiones 3D para Córdoba a pedido y por mayor | 3DMON" />
+  <meta name="twitter:description" content="¿Buscás impresiones 3D en Córdoba a pedido, repuestos o llaveros por mayor? En 3DMON fabricamos sin mínimos y enviamos rápido desde San Juan." />
+  <meta name="twitter:image" content="https://3dmon.shop/images/blog/impresion-3d-cordoba-envios.jpg" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E76DZMT0FL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    if (!window._dmIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-E76DZMT0FL');
+    }
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://3dmon.shop/blog/impresion-3d-cordoba-envios/#article",
+      "headline": "Impresiones 3D para Córdoba: pedidos a medida, repuestos y envíos rápidos",
+      "description": "¿Buscás impresiones 3D en Córdoba a pedido, repuestos o llaveros por mayor? En 3DMON fabricamos sin mínimos y enviamos rápido desde San Juan.",
+      "inLanguage": "es-AR",
+      "mainEntityOfPage": "https://3dmon.shop/blog/impresion-3d-cordoba-envios/",
+      "datePublished": "2026-12-01T10:45:00-03:00",
+      "dateModified": "2026-12-01T10:45:00-03:00",
+      "author": {
+        "@type": "Organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/"
+      },
+      "publisher": {
+        "@type": "LocalBusiness",
+        "@id": "https://3dmon.shop/#organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://3dmon.shop/logo-main.png"
+        }
+      },
+      "image": "https://3dmon.shop/images/blog/impresion-3d-cordoba-envios.jpg",
+      "breadcrumb": {
+        "@id": "https://3dmon.shop/blog/impresion-3d-cordoba-envios/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://3dmon.shop/blog/impresion-3d-cordoba-envios/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://3dmon.shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://3dmon.shop/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Impresiones 3D para Córdoba",
+          "item": "https://3dmon.shop/blog/impresion-3d-cordoba-envios/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://3dmon.shop/blog/impresion-3d-cordoba-envios/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuánto tarda en llegar un pedido de impresión 3D a Córdoba Capital o Río Cuarto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una vez finalizada la producción (2 a 5 días hábiles según el pedido), el envío desde San Juan a Córdoba suele demorar entre 2 y 4 días hábiles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo pedir una sola pieza o repuesto desde Córdoba?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. No pedimos mínimo de compra, así que podés encargar desde un repuesto puntual hasta lotes mayoristas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hacen envíos a localidades del interior de Córdoba como Carlos Paz o Villa María?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, despachamos a domicilio o a sucursal de correo en toda la provincia de Córdoba."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo mando un repuesto roto si no estoy en San Juan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nos mandás 2 o 3 fotos del repuesto al lado de una regla por WhatsApp y te guiamos para tomar las medidas clave."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo ver fotos de mis piezas antes de que salgan para Córdoba?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Siempre enviamos fotos del pedido terminado y embalado antes de despachar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo se abona el pedido?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Por transferencia bancaria: seña para iniciar producción y saldo al momento del despacho."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://3dmon.shop/blog/impresion-3d-cordoba-envios/#service",
+      "name": "Servicio de impresiones 3D con envíos a Córdoba",
+      "description": "Impresión 3D a medida de piezas personalizadas, repuestos, maquetas y llaveros por mayor con despacho rápido a Córdoba, Argentina.",
+      "serviceType": "Impresión 3D a medida",
+      "areaServed": "Córdoba, Argentina",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://3dmon.shop/#organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/",
+        "telephone": "+542644113760"
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/blog.css" />
+</head>
+
+<body>
+  <header class="main-header">
+    <a href="/" class="header-brand" aria-label="3DMON Inicio">
+      <img src="/logo-solo.png" alt="3DMON Logo" class="header-logo" />
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="/#servicios" class="nav-anchor-link">Cómo Trabajamos</a>
+      <a href="/#proyectos" class="nav-anchor-link">Portafolio</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Cambiar entre modo claro y oscuro">
+        <span class="theme-opt theme-opt-light">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <span class="theme-label">Modo Claro</span>
+        </span>
+        <span class="theme-opt theme-opt-dark">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span class="theme-label">Modo Oscuro</span>
+        </span>
+      </button>
+      <a href="https://wa.me/542644113760" class="nav-cta" target="_blank" rel="noopener noreferrer">
+        Pedí tu Presupuesto
+      </a>
+    </nav>
+  </header>
+
+  <main class="article-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Inicio</a>
+      <span aria-hidden="true">/</span>
+      <a href="/blog/">Blog</a>
+      <span aria-hidden="true">/</span>
+      <span>Impresiones 3D para Córdoba</span>
+    </nav>
+
+    <article>
+      <header>
+        <div class="article-meta-row">
+          <span class="axis-badge axis-comercial">Comercial y Servicios</span>
+          <span>Actualizado 1 de diciembre de 2026 · 5 min de lectura</span>
+        </div>
+
+        <h1 class="article-title">Impresiones 3D para Córdoba: pedidos a medida, repuestos y envíos rápidos</h1>
+
+        <section class="direct-answer" aria-label="Respuesta directa">
+          <p class="direct-answer-label">Respuesta Directa</p>
+          <p>Las <strong>impresiones 3D para Córdoba</strong> que fabricamos en 3DMON llegan rápido a Córdoba Capital, Río Cuarto, Villa María y Carlos Paz gracias a la cercanía logística con San Juan. Producimos desde una pieza personalizada o repuesto hasta lotes de souvenirs y merchandising sin mínimos ni comisiones de plataformas.</p>
+        </section>
+
+        <div class="direct-cta-bar" role="region" aria-label="Consulta rápida por WhatsApp">
+          <p class="direct-cta-text"><strong>¿Querés encargarlo hoy?</strong> Cotizá gratis por WhatsApp con el link de esta guía.</p>
+          <button type="button" class="nav-cta" data-wa-msg="Hola 3DMON, soy de Córdoba y quiero cotizar unas impresiones 3D a medida.">
+            Pedir Presupuesto
+          </button>
+        </div>
+
+        <figure class="article-hero-figure">
+          <img
+            src="/images/blog/impresion-3d-cordoba-envios.jpg"
+            alt="Caja de envío lista para despachar a Córdoba con piezas impresas en 3D personalizadas y embalaje protector"
+            width="1200"
+            height="675"
+            loading="eager"
+            decoding="async"
+          />
+        </figure>
+      </header>
+
+      <div class="article-body">
+<p>Córdoba tiene una demanda enorme de piezas en 3D, desde estudiantes de arquitectura y facultades de ingeniería hasta emprendedores, talleres mecánicos y comercios que buscan souvenirs o repuestos. Muchas veces los talleres céntricos están saturados o te exigen pedidos mínimos altos. Al estar en la región vecina de Cuyo, desde 3DMON despachamos hacia toda la provincia de Córdoba en tiempos muy ágiles.</p>
+
+        <h2>Qué encargan más nuestros clientes de Córdoba</h2>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="Pedidos de impresión 3D más frecuentes desde Córdoba">
+          <table>
+            <caption>Soluciones 3D más solicitadas con despacho a Córdoba Capital e interior</caption>
+            <thead>
+              <tr>
+                <th>Rubro</th>
+                <th>Qué nos piden</th>
+                <th>Material habitual</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Rubro"><strong>Repuestos de autos y motos</strong></td>
+                <td data-label="Qué piden">Clips, tapas de consola, guías y soportes resistentes al calor</td>
+                <td data-label="Material">PETG reforzado</td>
+              </tr>
+              <tr>
+                <td data-label="Rubro"><strong>Estudiantes y estudios</strong></td>
+                <td data-label="Qué piden"><a href="/blog/impresion-maquetas-arquitectura-3d/">Maquetas de arquitectura</a> y prototipos funcionales</td>
+                <td data-label="Material">PLA blanco mate / PLA+</td>
+              </tr>
+              <tr>
+                <td data-label="Rubro"><strong>Comercios y turismo</strong></td>
+                <td data-label="Qué piden">Llaveros con nombre, <a href="/blog/llaveros-nfc-chip-3d/">llaveros NFC</a> y souvenirs de sierras</td>
+                <td data-label="Material">PLA bicolor</td>
+              </tr>
+              <tr>
+                <td data-label="Rubro"><strong>Pastelería y eventos</strong></td>
+                <td data-label="Qué piden">Cortantes a medida y combos de souvenirs para 15 años</td>
+                <td data-label="Material">PLA</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Por qué conviene encargar directo y no por Marketplace</h2>
+        <p>En lugar de pagar el 20% a 35% extra de comisiones que suelen tener las publicaciones de <a href="/blog/impresion-3d-mercado-libre/">impresión 3D en Mercado Libre</a>, al pedir directo por WhatsApp recibís asesoramiento real, elegís colores exactos y abonás un único envío consolidado. Consultá cómo cotizamos en <a href="/blog/precio-presupuesto-impresion-3d/">precio y presupuesto de impresión 3D</a> y los detalles de nuestro <a href="/blog/servicio-impresion-3d-argentina/">servicio de impresión 3D en Argentina</a>.</p>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Preguntas Frecuentes</h2>
+          <details class="faq-item">
+            <summary>¿Cuánto tarda en llegar un pedido de impresión 3D a Córdoba Capital o Río Cuarto?</summary>
+            <div class="faq-answer"><p>Una vez finalizada la producción (2 a 5 días hábiles según el pedido), el envío desde San Juan a Córdoba suele demorar entre 2 y 4 días hábiles.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Puedo pedir una sola pieza o repuesto desde Córdoba?</summary>
+            <div class="faq-answer"><p>Sí. No pedimos mínimo de compra, así que podés encargar desde un repuesto puntual hasta lotes mayoristas.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Hacen envíos a localidades del interior de Córdoba como Carlos Paz o Villa María?</summary>
+            <div class="faq-answer"><p>Sí, despachamos a domicilio o a sucursal de correo en toda la provincia de Córdoba.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cómo mando un repuesto roto si no estoy en San Juan?</summary>
+            <div class="faq-answer"><p>Nos mandás 2 o 3 fotos del repuesto al lado de una regla por WhatsApp y te guiamos para tomar las medidas clave.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Puedo ver fotos de mis piezas antes de que salgan para Córdoba?</summary>
+            <div class="faq-answer"><p>Sí. Siempre enviamos fotos del pedido terminado y embalado antes de despachar.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cómo se abona el pedido?</summary>
+            <div class="faq-answer"><p>Por transferencia bancaria: seña para iniciar producción y saldo al momento del despacho.</p></div>
+          </details>
+        </section>
+
+        <aside class="cta-box">
+          <h2>Encargá tus piezas 3D desde Córdoba sin moverte</h2>
+          <p>Mandanos tu archivo, link de MakerWorld o foto por WhatsApp y recibí tu presupuesto con envío rápido a domicilio o sucursal.</p>
+          <div class="cta-actions">
+            <button
+              type="button"
+              class="nav-cta"
+              data-wa-msg="Hola 3DMON, soy de Córdoba y quiero cotizar unas impresiones 3D a medida."
+            >
+              Consultar por WhatsApp
+            </button>
+            <a href="/" class="btn-outline-gold">Conocer Servicios 3DMON</a>
+          </div>
+        </aside>
+
+        <section class="related-reading" aria-labelledby="related-heading">
+          <h2 id="related-heading">Seguir leyendo</h2>
+          <div class="related-grid">
+            <a href="/blog/impresion-3d-santa-fe/" class="related-card">
+              <span class="axis-badge axis-comercial">Comercial y Servicios</span>
+              <h3>Impresión 3D para Santa Fe y Rosario: piezas, prototipos y envíos</h3>
+              <p>Servicio online de impresión 3D para clientes, PyMEs y emprendedores de Santa Fe, Rosario, Rafaela y Venado Tuerto con envío protegido.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/impresion-3d-para-empresas/" class="related-card">
+              <span class="axis-badge axis-comercial">Comercial y Servicios</span>
+              <h3>Impresión 3D para empresas: regalos corporativos, eventos y marca</h3>
+              <p>Cómo usan las empresas la impresión 3D en Argentina para merchandising con marca, kits de bienvenida, repuestos de línea y maquetas comerciales.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/regalos-navidad-personalizados-3d/" class="related-card">
+              <span class="axis-badge axis-comercial">Comercial y Servicios</span>
+              <h3>Regalos de Navidad personalizados en 3D: ideas únicas para sorprender</h3>
+              <p>Opciones originales y útiles de regalos navideños y amigo invisible impresos en 3D según presupuesto y gustos reales de cada persona.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="/logo-solo.png" alt="3DMON" style="height: 40px; margin-bottom: 14px;" />
+        <p>Micropyme de Impresión 3D</p>
+        <p>San Juan, Capital</p>
+        <p>Envíos a todo el país</p>
+      </div>
+      <div class="footer-col">
+        <h4>SERVICIOS</h4>
+        <p>Impresión PLA / PETG</p>
+        <p>Prototipado Rápido</p>
+        <p>Pedidos Mayoristas</p>
+      </div>
+      <div class="footer-col">
+        <h4>GUÍAS Y BLOG</h4>
+        <a href="/blog/">Blog y Guías 3D</a>
+        <a href="/blog/?eje=principiantes">Comprador y Redes</a>
+        <a href="/blog/?eje=tecnico">Soluciones por Material</a>
+        <a href="/blog/?eje=comercial">Servicios y Presupuestos</a>
+      </div>
+      <div class="footer-col">
+        <h4>SEGUINOS</h4>
+        <a href="https://www.instagram.com/3d.mon_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/542644113760" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 3DMON - Laboratorio de Impresión. Todos los derechos reservados.</p>
+      <a
+        href="https://erikwebsite.com/"
+        target="_blank"
+        rel="noopener"
+        title="Diseño y desarrollo web de alta velocidad - Erik Website"
+        class="erik-badge"
+      >
+        <span class="erik-dot" aria-hidden="true"></span>
+        Desarrollo web por <strong>Erik Website</strong>
+      </a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/blog.js"></script>
+</body>
+
+</html>
