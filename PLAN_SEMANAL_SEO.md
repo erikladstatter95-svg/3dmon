@@ -95,12 +95,12 @@
 - [x] **`[comercial]`** `/blog/impresion-3d-para-empresas/` — `impresion 3d para empresas` (`50/mes`, merchandising corporativo y eventos B2B)
 - [x] **`[principiantes]`** `/blog/cuadros-relieve-impresion-3d/` — `cuadros impresion 3d` (`50/mes` · Bajo `23`)
 
-### Miércoles 02/12 (5 artículos — Geo-landings `500/mes` + Deportes y Eventos)
-- [ ] **`[comercial]`** `/blog/impresion-3d-mar-del-plata/` — `impresion 3d mar del plata` (`500/mes`)
-- [ ] **`[comercial]`** `/blog/impresion-3d-neuquen-envios/` — `impresion 3d neuquen` (`500/mes`)
-- [ ] **`[comercial]`** `/blog/impresion-3d-bahia-blanca/` — `impresion 3d bahia blanca` (`500/mes` · Bajo `22`)
-- [ ] **`[comercial]`** `/blog/medallas-trofeos-impresos-3d/` — `medallas y trofeos en 3d` (torneos, maratones y clubes)
-- [ ] **`[principiantes]`** `/blog/maquetas-estadios-futbol-3d/` — `maquetas 3d estadios de futbol`
+### Miércoles 02/12 (**COMPLETADA** — Geo-landings `500/mes` + Deportes y Eventos)
+- [x] **`[comercial]`** `/blog/impresion-3d-mar-del-plata/` — `impresion 3d mar del plata` (`500/mes`)
+- [x] **`[comercial]`** `/blog/impresion-3d-neuquen-envios/` — `impresion 3d neuquen` (`500/mes`)
+- [x] **`[comercial]`** `/blog/impresion-3d-bahia-blanca/` — `impresion 3d bahia blanca` (`500/mes` · Bajo `22`)
+- [x] **`[comercial]`** `/blog/medallas-trofeos-impresos-3d/` — `medallas y trofeos en 3d` (torneos, maratones y clubes)
+- [x] **`[principiantes]`** `/blog/maquetas-estadios-futbol-3d/` — `maquetas 3d estadios de futbol`
 
 ### Jueves 03/12 (5 artículos — Acabados `500/mes`, Cultura Argentina y Eventos)
 - [ ] **`[principiantes]`** `/blog/mates-personalizados-en-3d/` — mates temáticos con vaso interno apto consumo

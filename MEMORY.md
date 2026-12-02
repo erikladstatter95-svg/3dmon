@@ -113,4 +113,7 @@
 - [x] **2026-12-01 — Semana 2 Martes (5 artículos: Resina comprador, Geo Córdoba/Santa Fe, B2B Empresas, Cuadros 3D -> 40 guías totales):**
   - Publicados `resina-vs-filamento-cual-pedir`, `impresion-3d-cordoba-envios`, `impresion-3d-santa-fe`, `impresion-3d-para-empresas` y `cuadros-relieve-impresion-3d` (1 imagen generada + 4 fotos reales del taller `p2`, `p3`, `p7`, `p6` procesadas a `1200x675` por `503` temporal del generador).
   - Sincronizados `blog/index.html` (`40` guías: `P=14`, `T=7`, `C=19`), `sitemap.xml` + `public/sitemap.xml` (`42` URLs) y `llms.txt` + `public/llms.txt`.
+- [x] **2026-12-02 — Semana 2 Miércoles (5 artículos: Mar del Plata, Neuquén, Bahía Blanca, Medallas/Trofeos, Estadios 3D -> 45 guías totales):**
+  - Publicados `impresion-3d-mar-del-plata`, `impresion-3d-neuquen-envios`, `impresion-3d-bahia-blanca`, `medallas-trofeos-impresos-3d` y `maquetas-estadios-futbol-3d` (4 imágenes nuevas generadas + 1 foto real de maqueta `p9` por `503` temporal del generador).
+  - Sincronizados `blog/index.html` (`45` guías: `P=15`, `T=7`, `C=23`), `sitemap.xml` + `public/sitemap.xml` (`47` URLs) y `llms.txt` + `public/llms.txt`.
 - [ ] **Pendiente en Panel Cloudflare (manual del dueño):** Verificar *Always Use HTTPS* y revisar interruptor *Managed `robots.txt`* en AI Crawl Control si se desea permitir bots de entrenamiento además de los de búsqueda.
