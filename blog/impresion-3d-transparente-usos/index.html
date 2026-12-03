@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('3dmon_theme') || 'dark';
+      if (savedTheme !== 'light' && savedTheme !== 'dark') savedTheme = 'dark';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+    } catch (e) {}
+  </script>
+
+  <!-- Filtro de Trafico Interno (?soy_erik=1 / ?soy_3dmon=1 / localhost / localStorage) -->
+  <script id="dm-internal-filter">
+    (function () {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik') || p.get('soy_3dmon');
+        if (mode === '1') {
+          localStorage.setItem('dm_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('dm_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('dm_ignore_analytics') === '1'
+        ) {
+          window._dmIgnoreAnalytics = true;
+          window['ga-disable-G-E76DZMT0FL'] = true;
+        }
+        if (mode === '1' || mode === '0') {
+          window.addEventListener('DOMContentLoaded', function () {
+            var b = document.createElement('div');
+            b.style.cssText = 'position:fixed;bottom:20px;right:20px;z-index:99999;background:#0f172a;color:#3D8700;border:1px solid #3D8700;padding:12px 18px;border-radius:10px;font-family:sans-serif;font-size:13px;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,0.5);max-width:340px;';
+            b.textContent = mode === '1'
+              ? 'Filtro Interno Activado: Tus visitas en este navegador ya NO cuentan en GA4.'
+              : 'Filtro Interno Desactivado: Este navegador vuelve a enviar datos a GA4.';
+            document.body.appendChild(b);
+            setTimeout(function () { b.remove(); }, 6000);
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <title>Impresión 3D transparente y translúcida: usos reales | 3DMON</title>
+  <meta name="description" content="Guía honesta para compradores sobre impresión 3D transparente o translúcida en PETG: difusores LED, lámparas, envases de prueba y vitrinas en 3DMON." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://3dmon.shop/blog/impresion-3d-transparente-usos/" />
+  <link rel="icon" type="image/png" href="/logo-solo.png" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="3DMON" />
+  <meta property="og:url" content="https://3dmon.shop/blog/impresion-3d-transparente-usos/" />
+  <meta property="og:title" content="Impresión 3D transparente y translúcida: usos reales | 3DMON" />
+  <meta property="og:description" content="Guía honesta para compradores sobre impresión 3D transparente o translúcida en PETG: difusores LED, lámparas, envases de prueba y vitrinas en 3DMON." />
+  <meta property="og:image" content="https://3dmon.shop/images/blog/impresion-3d-transparente-usos.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Impresión 3D transparente y translúcida: usos reales | 3DMON" />
+  <meta name="twitter:description" content="Guía honesta para compradores sobre impresión 3D transparente o translúcida en PETG: difusores LED, lámparas, envases de prueba y vitrinas en 3DMON." />
+  <meta name="twitter:image" content="https://3dmon.shop/images/blog/impresion-3d-transparente-usos.jpg" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E76DZMT0FL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    if (!window._dmIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-E76DZMT0FL');
+    }
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://3dmon.shop/blog/impresion-3d-transparente-usos/#article",
+      "headline": "Impresión 3D transparente: qué esperar y para qué piezas conviene",
+      "description": "Guía honesta para compradores sobre impresión 3D transparente o translúcida en PETG: difusores LED, lámparas, envases de prueba y vitrinas en 3DMON.",
+      "inLanguage": "es-AR",
+      "mainEntityOfPage": "https://3dmon.shop/blog/impresion-3d-transparente-usos/",
+      "datePublished": "2026-12-03T11:00:00-03:00",
+      "dateModified": "2026-12-03T11:00:00-03:00",
+      "author": {
+        "@type": "Organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/"
+      },
+      "publisher": {
+        "@type": "LocalBusiness",
+        "@id": "https://3dmon.shop/#organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://3dmon.shop/logo-main.png"
+        }
+      },
+      "image": "https://3dmon.shop/images/blog/impresion-3d-transparente-usos.jpg",
+      "breadcrumb": {
+        "@id": "https://3dmon.shop/blog/impresion-3d-transparente-usos/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://3dmon.shop/blog/impresion-3d-transparente-usos/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://3dmon.shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://3dmon.shop/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Impresión 3D transparente",
+          "item": "https://3dmon.shop/blog/impresion-3d-transparente-usos/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://3dmon.shop/blog/impresion-3d-transparente-usos/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿La impresión 3D transparente queda igual que un vidrio liso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. En filamento PETG queda con un acabado translúcido esmerilado que deja pasar mucha luz, ideal para difusores LED y lámparas, pero no es transparente óptico como un lente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El PETG transparente se pone amarillo con el tiempo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En interiores resiste muy bien; el PETG mantiene su claridad translúcida mucho mejor que otros plásticos económicos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sirve para tapas de luces de freno o faros de autos viejos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Como difusor o cubierta de prueba translúcida funciona bien, aunque siempre evaluamos la temperatura del foco (en LED va perfecto; cerca de lámparas halógenas muy calientes no se recomienda)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Pueden combinar base negra o de color con pantalla transparente?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, podemos imprimir la base en negro mate y la pantalla difusora en PETG translúcido para encastrar juntas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué grosor conviene para que pase bien la luz de un LED?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Paredes de 1,2 a 2 mm dejan pasar una cantidad excelente de luz suavizando los puntos del LED."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hacen envíos de piezas translúcidas a todo el país?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, enviamos a toda Argentina desde San Juan Capital."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/blog.css" />
+</head>
+
+<body>
+  <header class="main-header">
+    <a href="/" class="header-brand" aria-label="3DMON Inicio">
+      <img src="/logo-solo.png" alt="3DMON Logo" class="header-logo" />
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="/#servicios" class="nav-anchor-link">Cómo Trabajamos</a>
+      <a href="/#proyectos" class="nav-anchor-link">Portafolio</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Cambiar entre modo claro y oscuro">
+        <span class="theme-opt theme-opt-light">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <span class="theme-label">Modo Claro</span>
+        </span>
+        <span class="theme-opt theme-opt-dark">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span class="theme-label">Modo Oscuro</span>
+        </span>
+      </button>
+      <a href="https://wa.me/542644113760" class="nav-cta" target="_blank" rel="noopener noreferrer">
+        Pedí tu Presupuesto
+      </a>
+    </nav>
+  </header>
+
+  <main class="article-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Inicio</a>
+      <span aria-hidden="true">/</span>
+      <a href="/blog/">Blog</a>
+      <span aria-hidden="true">/</span>
+      <span>Impresión 3D transparente</span>
+    </nav>
+
+    <article>
+      <header>
+        <div class="article-meta-row">
+          <span class="axis-badge axis-tecnico">Soluciones por Material</span>
+          <span>Actualizado 3 de diciembre de 2026 · 5 min de lectura</span>
+        </div>
+
+        <h1 class="article-title">Impresión 3D transparente: qué esperar y para qué piezas conviene</h1>
+
+        <section class="direct-answer" aria-label="Respuesta directa">
+          <p class="direct-answer-label">Respuesta Directa</p>
+          <p>La <strong>impresión 3D transparente</strong> en filamento PETG logra un acabado translúcido tipo vidrio esmerilado o hielo, ideal para difusores de tiras LED, pantallas de veladores, guías de luz y prototipos donde necesitás ver el interior. En 3DMON te asesoramos con honestidad para que el resultado cumpla lo que esperás.</p>
+        </section>
+
+        <div class="direct-cta-bar" role="region" aria-label="Consulta rápida por WhatsApp">
+          <p class="direct-cta-text"><strong>¿Querés encargarlo hoy?</strong> Cotizá gratis por WhatsApp con el link de esta guía.</p>
+          <button type="button" class="nav-cta" data-wa-msg="Hola 3DMON, quiero consultar por una pieza en material transparente o translúcido impreso en 3D.">
+            Pedir Presupuesto
+          </button>
+        </div>
+
+        <figure class="article-hero-figure">
+          <img
+            src="/images/blog/impresion-3d-transparente-usos.jpg"
+            alt="Pantalla de lámpara geométrica translúcida impresa en 3D en PETG dejando pasar luz cálida sobre mesa oscura"
+            width="1200"
+            height="675"
+            loading="eager"
+            decoding="async"
+          />
+        </figure>
+      </header>
+
+      <div class="article-body">
+<p>Muchas personas buscan "impresión 3D transparente" imaginando una copa de cristal totalmente invisible. Como en 3DMON preferimos ser 100% honestos antes de que encargues, te contamos la realidad: en impresión por filamento, las microcapas dejan un efecto <strong>translúcido esmerilado</strong> (muy parecido al vidrio satinado o al acrílico opalino). Justamente ese efecto es espectacular para iluminación, pero no sirve si buscás una lente óptica perfecta.</p>
+
+        <h2>Dónde se luce muchísimo el PETG transparente</h2>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="Usos recomendados para impresión 3D transparente y translúcida">
+          <table>
+            <caption>Aplicaciones donde el acabado translúcido en PETG da resultados excelentes</caption>
+            <thead>
+              <tr>
+                <th>Aplicación</th>
+                <th>Cómo funciona</th>
+                <th>Ventaja</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Aplicación"><strong>Difusores LED y carteles</strong></td>
+                <td data-label="Cómo funciona">Suaviza los puntos individuales de la tira LED en luz pareja</td>
+                <td data-label="Ventaja">Efecto neón o caja de luz limpia sin encandilar</td>
+              </tr>
+              <tr>
+                <td data-label="Aplicación"><strong>Pantallas de veladores geométricos</strong></td>
+                <td data-label="Cómo funciona">Deja brillar las facetas y texturas con luz cálida o RGB</td>
+                <td data-label="Ventaja">Livianas e irrompibles frente al vidrio</td>
+              </tr>
+              <tr>
+                <td data-label="Aplicación"><strong>Carcasas de electrónica (IoT)</strong></td>
+                <td data-label="Cómo funciona">Permite ver luces testigo internas sin abrir el gabinete</td>
+                <td data-label="Ventaja">Ahorra ventanas de acrílico adicionales</td>
+              </tr>
+              <tr>
+                <td data-label="Aplicación"><strong>Prototipos de flujo / contenedores</strong></td>
+                <td data-label="Cómo funciona">Deja intuir nivel o ubicación de componentes internos</td>
+                <td data-label="Ventaja">Útil en pruebas de ingeniería para PyMEs</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Además, al fabricarse en PETG, estas piezas soportan mejor el calor cercano a luminarias LED que el PLA básico (ver <a href="/blog/piezas-3d-resistentes-calor/">piezas 3D resistentes al calor</a>). Si buscás iluminación con fotos reales, comparalo con nuestras <a href="/blog/lamparas-litofania-foto-3d/">lámparas litofanías</a>. Consultá precios en <a href="/blog/precio-presupuesto-impresion-3d/">presupuestos de impresión 3D</a>, ahorrá frente a <a href="/blog/impresion-3d-mercado-libre/">Mercado Libre</a> y pedí envío mediante nuestro <a href="/blog/servicio-impresion-3d-argentina/">servicio en Argentina</a>.</p>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Preguntas Frecuentes</h2>
+          <details class="faq-item">
+            <summary>¿La impresión 3D transparente queda igual que un vidrio liso?</summary>
+            <div class="faq-answer"><p>No. En filamento PETG queda con un acabado translúcido esmerilado que deja pasar mucha luz, ideal para difusores LED y lámparas, pero no es transparente óptico como un lente.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿El PETG transparente se pone amarillo con el tiempo?</summary>
+            <div class="faq-answer"><p>En interiores resiste muy bien; el PETG mantiene su claridad translúcida mucho mejor que otros plásticos económicos.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Sirve para tapas de luces de freno o faros de autos viejos?</summary>
+            <div class="faq-answer"><p>Como difusor o cubierta de prueba translúcida funciona bien, aunque siempre evaluamos la temperatura del foco (en LED va perfecto; cerca de lámparas halógenas muy calientes no se recomienda).</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Pueden combinar base negra o de color con pantalla transparente?</summary>
+            <div class="faq-answer"><p>Sí, podemos imprimir la base en negro mate y la pantalla difusora en PETG translúcido para encastrar juntas.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Qué grosor conviene para que pase bien la luz de un LED?</summary>
+            <div class="faq-answer"><p>Paredes de 1,2 a 2 mm dejan pasar una cantidad excelente de luz suavizando los puntos del LED.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Hacen envíos de piezas translúcidas a todo el país?</summary>
+            <div class="faq-answer"><p>Sí, enviamos a toda Argentina desde San Juan Capital.</p></div>
+          </details>
+        </section>
+
+        <aside class="cta-box">
+          <h2>¿Necesitás un difusor LED o pieza translúcida a medida?</h2>
+          <p>Mandanos tu diseño o idea por WhatsApp y te confirmamos cómo va a pasar la luz y el espesor recomendado.</p>
+          <div class="cta-actions">
+            <button
+              type="button"
+              class="nav-cta"
+              data-wa-msg="Hola 3DMON, quiero consultar por una pieza en material transparente o translúcido impreso en 3D."
+            >
+              Consultar por WhatsApp
+            </button>
+            <a href="/" class="btn-outline-gold">Conocer Servicios 3DMON</a>
+          </div>
+        </aside>
+
+        <section class="related-reading" aria-labelledby="related-heading">
+          <h2 id="related-heading">Seguir leyendo</h2>
+          <div class="related-grid">
+            <a href="/blog/impresion-3d-multicolor-acabados/" class="related-card">
+              <span class="axis-badge axis-tecnico">Soluciones por Material</span>
+              <h3>Impresión 3D multicolor: piezas en varios colores sin pintar a mano</h3>
+              <p>Qué podés pedir en varios colores directos de impresión para lograr logos nítidos, llaveros contrastados y regalos sin pintura que se desgaste.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/resina-vs-filamento-cual-pedir/" class="related-card">
+              <span class="axis-badge axis-tecnico">Soluciones por Material</span>
+              <h3>Impresión 3D en resina vs filamento: cuál conviene pedir según tu pieza</h3>
+              <p>Diferencias reales para el comprador entre encargar en resina o filamento FDM: qué conviene para miniaturas, repuestos, figuras y regalos.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/modelado-3d-desde-foto/" class="related-card">
+              <span class="axis-badge axis-tecnico">Soluciones por Material</span>
+              <h3>Cómo diseñamos e imprimimos una pieza en 3D desde fotos o una muestra rota</h3>
+              <p>No hace falta saber diseño 3D para encargar: te explicamos qué fotos y medidas mandarnos para reconstruir tu pieza desde cero.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="/logo-solo.png" alt="3DMON" style="height: 40px; margin-bottom: 14px;" />
+        <p>Micropyme de Impresión 3D</p>
+        <p>San Juan, Capital</p>
+        <p>Envíos a todo el país</p>
+      </div>
+      <div class="footer-col">
+        <h4>SERVICIOS</h4>
+        <p>Impresión PLA / PETG</p>
+        <p>Prototipado Rápido</p>
+        <p>Pedidos Mayoristas</p>
+      </div>
+      <div class="footer-col">
+        <h4>GUÍAS Y BLOG</h4>
+        <a href="/blog/">Blog y Guías 3D</a>
+        <a href="/blog/?eje=principiantes">Comprador y Redes</a>
+        <a href="/blog/?eje=tecnico">Soluciones por Material</a>
+        <a href="/blog/?eje=comercial">Servicios y Presupuestos</a>
+      </div>
+      <div class="footer-col">
+        <h4>SEGUINOS</h4>
+        <a href="https://www.instagram.com/3d.mon_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/542644113760" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 3DMON - Laboratorio de Impresión. Todos los derechos reservados.</p>
+      <a
+        href="https://erikwebsite.com/"
+        target="_blank"
+        rel="noopener"
+        title="Diseño y desarrollo web de alta velocidad - Erik Website"
+        class="erik-badge"
+      >
+        <span class="erik-dot" aria-hidden="true"></span>
+        Desarrollo web por <strong>Erik Website</strong>
+      </a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/blog.js"></script>
+</body>
+
+</html>

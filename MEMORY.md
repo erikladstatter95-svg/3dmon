@@ -116,4 +116,7 @@
 - [x] **2026-12-02 — Semana 2 Miércoles (5 artículos: Mar del Plata, Neuquén, Bahía Blanca, Medallas/Trofeos, Estadios 3D -> 45 guías totales):**
   - Publicados `impresion-3d-mar-del-plata`, `impresion-3d-neuquen-envios`, `impresion-3d-bahia-blanca`, `medallas-trofeos-impresos-3d` y `maquetas-estadios-futbol-3d` (4 imágenes nuevas generadas + 1 foto real de maqueta `p9` por `503` temporal del generador).
   - Sincronizados `blog/index.html` (`45` guías: `P=15`, `T=7`, `C=23`), `sitemap.xml` + `public/sitemap.xml` (`47` URLs) y `llms.txt` + `public/llms.txt`.
+- [x] **2026-12-03 — Semana 2 Jueves (5 artículos: Mates, Multicolor, Transparente, Piezas Grandes, Toppers Tortas -> 50 guías totales):**
+  - Publicados `mates-personalizados-en-3d`, `impresion-3d-multicolor-acabados`, `impresion-3d-transparente-usos`, `impresion-3d-piezas-grandes` y `toppers-tortas-impresos-3d` con 5 fotografías editoriales nuevas `1200x675`.
+  - Sincronizados `blog/index.html` (`50` guías: `P=16`, `T=9`, `C=25`), `sitemap.xml` + `public/sitemap.xml` (`52` URLs) y `llms.txt` + `public/llms.txt`.
 - [ ] **Pendiente en Panel Cloudflare (manual del dueño):** Verificar *Always Use HTTPS* y revisar interruptor *Managed `robots.txt`* en AI Crawl Control si se desea permitir bots de entrenamiento además de los de búsqueda.

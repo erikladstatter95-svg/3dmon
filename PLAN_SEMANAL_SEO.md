@@ -102,12 +102,12 @@
 - [x] **`[comercial]`** `/blog/medallas-trofeos-impresos-3d/` — `medallas y trofeos en 3d` (torneos, maratones y clubes)
 - [x] **`[principiantes]`** `/blog/maquetas-estadios-futbol-3d/` — `maquetas 3d estadios de futbol`
 
-### Jueves 03/12 (5 artículos — Acabados `500/mes`, Cultura Argentina y Eventos)
-- [ ] **`[principiantes]`** `/blog/mates-personalizados-en-3d/` — mates temáticos con vaso interno apto consumo
-- [ ] **`[tecnico]`** `/blog/impresion-3d-multicolor-acabados/` — `impresion 3d multicolor` (`500/mes`)
-- [ ] **`[tecnico]`** `/blog/impresion-3d-transparente-usos/` — `impresion 3d transparente` (`500/mes`)
-- [ ] **`[comercial]`** `/blog/impresion-3d-piezas-grandes/` — `impresion 3d grande` / piezas grandes en partes (`500/mes`)
-- [ ] **`[comercial]`** `/blog/toppers-tortas-impresos-3d/` — toppers personalizados para tortas y mesas dulces
+### Jueves 03/12 (**COMPLETADA** — Acabados `500/mes`, Cultura Argentina y Eventos)
+- [x] **`[principiantes]`** `/blog/mates-personalizados-en-3d/` — mates temáticos con vaso interno apto consumo
+- [x] **`[tecnico]`** `/blog/impresion-3d-multicolor-acabados/` — `impresion 3d multicolor` (`500/mes`)
+- [x] **`[tecnico]`** `/blog/impresion-3d-transparente-usos/` — `impresion 3d transparente` (`500/mes`)
+- [x] **`[comercial]`** `/blog/impresion-3d-piezas-grandes/` — `impresion 3d grande` / piezas grandes en partes (`500/mes`)
+- [x] **`[comercial]`** `/blog/toppers-tortas-impresos-3d/` — toppers personalizados para tortas y mesas dulces
 
 ### Viernes 04/12 (5 artículos — Nichos de alto margen)
 - [ ] **`[comercial]`** `/blog/repuestos-autos-impresos-3d/` — `repuestos de autos impresos en 3d` (`50/mes`, cabina y clips)

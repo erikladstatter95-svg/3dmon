@@ -22,6 +22,11 @@
 
 ## Guías Publicadas (/blog/)
 
+- [Mates personalizados en 3D: diseños temáticos seguros para usar](https://3dmon.shop/blog/mates-personalizados-en-3d/): Cómo funcionan los mates 3D con recipiente interior desmontable apto agua caliente, qué temáticas podés pedir y cómo limpiarlos.
+- [Impresión 3D multicolor: piezas en varios colores sin pintar a mano](https://3dmon.shop/blog/impresion-3d-multicolor-acabados/): Qué podés pedir en varios colores directos de impresión para lograr logos nítidos, llaveros contrastados y regalos sin pintura que se desgaste.
+- [Impresión 3D transparente: qué esperar y para qué piezas conviene](https://3dmon.shop/blog/impresion-3d-transparente-usos/): La verdad sobre el acabado transparente en impresión 3D: efecto hielo esmerilado ideal para difusores LED, luces y piezas técnicas.
+- [Impresión 3D grande: cómo fabricamos piezas de gran tamaño en partes](https://3dmon.shop/blog/impresion-3d-piezas-grandes/): Cómo resolvemos proyectos grandes (cascos, carteles, maquetas y carcasas de más de 25 cm) mediante módulos con encastre invisible y firme.
+- [Toppers para tortas impresos en 3D: cumpleaños, 15 años y casamientos](https://3dmon.shop/blog/toppers-tortas-impresos-3d/): Cake toppers rígidos, lavables y reutilizables con nombre, edad, siluetas o logo en tonos dorados, pastel y metalizados para pastelería.
 - [Impresión 3D para Mar del Plata: piezas a medida, souvenirs y envíos](https://3dmon.shop/blog/impresion-3d-mar-del-plata/): Cómo encargar piezas en 3D desde Mar del Plata y la Costa Atlántica con presupuesto gratis en 24-48 hs y entrega directa.
 - [Impresión 3D para Neuquén y Alto Valle: piezas técnicas y envíos](https://3dmon.shop/blog/impresion-3d-neuquen-envios/): Fabricación de piezas funcionales en PETG y TPU, gabinetes, repuestos y pedidos comerciales para Neuquén y el Alto Valle.
 - [Impresión 3D para Bahía Blanca: repuestos, prototipos y regalos](https://3dmon.shop/blog/impresion-3d-bahia-blanca/): Servicio online de impresión 3D para Bahía Blanca y el sur bonaerense: presupuesto gratuito en 24-48 hs y envíos protegidos.
