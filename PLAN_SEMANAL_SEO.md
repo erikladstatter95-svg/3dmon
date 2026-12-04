@@ -109,12 +109,12 @@
 - [x] **`[comercial]`** `/blog/impresion-3d-piezas-grandes/` — `impresion 3d grande` / piezas grandes en partes (`500/mes`)
 - [x] **`[comercial]`** `/blog/toppers-tortas-impresos-3d/` — toppers personalizados para tortas y mesas dulces
 
-### Viernes 04/12 (5 artículos — Nichos de alto margen)
-- [ ] **`[comercial]`** `/blog/repuestos-autos-impresos-3d/` — `repuestos de autos impresos en 3d` (`50/mes`, cabina y clips)
-- [ ] **`[principiantes]`** `/blog/accesorios-cosplay-impresos-3d/` — cascos, máscaras y props de películas/series a medida
-- [ ] **`[principiantes]`** `/blog/miniaturas-juegos-mesa-3d/` — `impresion miniaturas 3d` (`50/mes`, torres de dados y rol)
-- [ ] **`[comercial]`** `/blog/comprar-impresora-vs-encargar/` — conviene comprar impresora 3D o encargar tus piezas
-- [ ] **`[tecnico]`** `/blog/materiales-impresion-3d-guia/` — `de que material son las impresiones 3d` (`50/mes` · Bajo `13`)
+### Viernes 04/12 (**COMPLETADA** — Nichos de alto margen)
+- [x] **`[comercial]`** `/blog/repuestos-autos-impresos-3d/` — `repuestos de autos impresos en 3d` (`50/mes`, clips y perillas de cabina)
+- [x] **`[principiantes]`** `/blog/accesorios-cosplay-impresos-3d/` — cascos, máscaras y props de películas/series a medida
+- [x] **`[principiantes]`** `/blog/miniaturas-juegos-mesa-3d/` — `impresion miniaturas 3d` (`50/mes`, torres de dados y rol)
+- [x] **`[comercial]`** `/blog/comprar-impresora-vs-encargar/` — conviene comprar impresora 3D o encargar tus piezas
+- [x] **`[tecnico]`** `/blog/materiales-impresion-3d-guia/` — `de que material son las impresiones 3d` (`50/mes` · Bajo `13`)
 
 ### Sábado 05/12 (5 artículos — Expansión Regional + Emprendedores)
 - [ ] **`[comercial]`** `/blog/impresion-3d-buenos-aires/` — `impresion 3d buenos aires` (`50/mes` · Medio `34`)

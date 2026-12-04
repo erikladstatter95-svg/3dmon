@@ -22,6 +22,11 @@
 
 ## Guías Publicadas (/blog/)
 
+- [Clips, perillas y piezas de cabina para autos impresos en 3D](https://3dmon.shop/blog/repuestos-autos-impresos-3d/): Qué piezas plásticas del interior del auto, consola o tablero se pueden fabricar en 3D en PETG para soportar calor y uso diario.
+- [Accesorios y cascos cosplay impresos en 3D: props de cine y series](https://3dmon.shop/blog/accesorios-cosplay-impresos-3d/): Cómo encargar cascos, máscaras, escudos y props de cine, series o videojuegos escalados exactamente a tu medida.
+- [Miniaturas, torres de dados y organizadores de juegos de mesa en 3D](https://3dmon.shop/blog/miniaturas-juegos-mesa-3d/): Cómo mejorar tus partidas de rol y juegos de mesa con torres de dados, insertos organizadores de cartas y escenografía impresa en 3D.
+- [¿Conviene comprar una impresora 3D o encargar tus piezas a un taller?](https://3dmon.shop/blog/comprar-impresora-vs-encargar/): Comparativa transparente de costos, tiempo, mantenimiento y fallas para saber cuándo conviene encargar a 3DMON en lugar de comprar una máquina.
+- [De qué material son las impresiones 3D: cuál pedir según el uso real](https://3dmon.shop/blog/materiales-impresion-3d-guia/): Explicación sin jerga técnica de los 4 materiales principales que usamos en 3DMON para que sepas exactamente qué pedir en tu presupuesto.
 - [Mates personalizados en 3D: diseños temáticos seguros para usar](https://3dmon.shop/blog/mates-personalizados-en-3d/): Cómo funcionan los mates 3D con recipiente interior desmontable apto agua caliente, qué temáticas podés pedir y cómo limpiarlos.
 - [Impresión 3D multicolor: piezas en varios colores sin pintar a mano](https://3dmon.shop/blog/impresion-3d-multicolor-acabados/): Qué podés pedir en varios colores directos de impresión para lograr logos nítidos, llaveros contrastados y regalos sin pintura que se desgaste.
 - [Impresión 3D transparente: qué esperar y para qué piezas conviene](https://3dmon.shop/blog/impresion-3d-transparente-usos/): La verdad sobre el acabado transparente en impresión 3D: efecto hielo esmerilado ideal para difusores LED, luces y piezas técnicas.

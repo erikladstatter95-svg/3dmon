@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('3dmon_theme') || 'dark';
+      if (savedTheme !== 'light' && savedTheme !== 'dark') savedTheme = 'dark';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+    } catch (e) {}
+  </script>
+
+  <!-- Filtro de Trafico Interno (?soy_erik=1 / ?soy_3dmon=1 / localhost / localStorage) -->
+  <script id="dm-internal-filter">
+    (function () {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik') || p.get('soy_3dmon');
+        if (mode === '1') {
+          localStorage.setItem('dm_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('dm_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('dm_ignore_analytics') === '1'
+        ) {
+          window._dmIgnoreAnalytics = true;
+          window['ga-disable-G-E76DZMT0FL'] = true;
+        }
+        if (mode === '1' || mode === '0') {
+          window.addEventListener('DOMContentLoaded', function () {
+            var b = document.createElement('div');
+            b.style.cssText = 'position:fixed;bottom:20px;right:20px;z-index:99999;background:#0f172a;color:#3D8700;border:1px solid #3D8700;padding:12px 18px;border-radius:10px;font-family:sans-serif;font-size:13px;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,0.5);max-width:340px;';
+            b.textContent = mode === '1'
+              ? 'Filtro Interno Activado: Tus visitas en este navegador ya NO cuentan en GA4.'
+              : 'Filtro Interno Desactivado: Este navegador vuelve a enviar datos a GA4.';
+            document.body.appendChild(b);
+            setTimeout(function () { b.remove(); }, 6000);
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <title>Miniaturas, torres de dados y juegos de mesa 3D | 3DMON</title>
+  <meta name="description" content="Encargá torres de dados, insertos organizadores de cajas, escenografía y fichas impresas en 3D para D&amp;D, Catan y juegos de mesa en 3DMON." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://3dmon.shop/blog/miniaturas-juegos-mesa-3d/" />
+  <link rel="icon" type="image/png" href="/logo-solo.png" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="3DMON" />
+  <meta property="og:url" content="https://3dmon.shop/blog/miniaturas-juegos-mesa-3d/" />
+  <meta property="og:title" content="Miniaturas, torres de dados y juegos de mesa 3D | 3DMON" />
+  <meta property="og:description" content="Encargá torres de dados, insertos organizadores de cajas, escenografía y fichas impresas en 3D para D&amp;D, Catan y juegos de mesa en 3DMON." />
+  <meta property="og:image" content="https://3dmon.shop/images/blog/miniaturas-juegos-mesa-3d.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Miniaturas, torres de dados y juegos de mesa 3D | 3DMON" />
+  <meta name="twitter:description" content="Encargá torres de dados, insertos organizadores de cajas, escenografía y fichas impresas en 3D para D&amp;D, Catan y juegos de mesa en 3DMON." />
+  <meta name="twitter:image" content="https://3dmon.shop/images/blog/miniaturas-juegos-mesa-3d.jpg" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E76DZMT0FL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    if (!window._dmIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-E76DZMT0FL');
+    }
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://3dmon.shop/blog/miniaturas-juegos-mesa-3d/#article",
+      "headline": "Miniaturas, torres de dados y organizadores de juegos de mesa en 3D",
+      "description": "Encargá torres de dados, insertos organizadores de cajas, escenografía y fichas impresas en 3D para D&D, Catan y juegos de mesa en 3DMON.",
+      "inLanguage": "es-AR",
+      "mainEntityOfPage": "https://3dmon.shop/blog/miniaturas-juegos-mesa-3d/",
+      "datePublished": "2026-12-04T09:50:00-03:00",
+      "dateModified": "2026-12-04T09:50:00-03:00",
+      "author": {
+        "@type": "Organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/"
+      },
+      "publisher": {
+        "@type": "LocalBusiness",
+        "@id": "https://3dmon.shop/#organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://3dmon.shop/logo-main.png"
+        }
+      },
+      "image": "https://3dmon.shop/images/blog/miniaturas-juegos-mesa-3d.jpg",
+      "breadcrumb": {
+        "@id": "https://3dmon.shop/blog/miniaturas-juegos-mesa-3d/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://3dmon.shop/blog/miniaturas-juegos-mesa-3d/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://3dmon.shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://3dmon.shop/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Miniaturas y juegos de mesa en 3D",
+          "item": "https://3dmon.shop/blog/miniaturas-juegos-mesa-3d/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://3dmon.shop/blog/miniaturas-juegos-mesa-3d/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Pueden imprimir un inserto organizador para la caja exacta de mi juego de mesa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Solo decinos el nombre del juego (y si usás cartas con folios protectores) o mandanos el link del modelo y lo verificamos antes de imprimir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las torres de dados hacen mucho ruido o son firmes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Imprimimos torres sólidas y estables; podés sumarles fieltro adhesivo en la bandeja de caída si querés amortiguar el sonido."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué conviene para escenografía de rol y torres: filamento o resina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para escenografía grande, insertos, torres de dados y porta cartas el filamento PLA/PLA+ es mucho más resistente y económico que la resina."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Pueden imprimir fichas en los colores exactos de cada jugador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, podés elegir los tonos de cada bandeja o set de fichas para identificar rápido a cada jugador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hacen descuento si un grupo de rol pide varias torres o sets juntos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, al imprimir varias piezas en una tanda aplicamos descuento por cantidad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Envían accesorios de juegos de mesa a todo el país?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, despachamos a toda Argentina desde San Juan Capital."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/blog.css" />
+</head>
+
+<body>
+  <header class="main-header">
+    <a href="/" class="header-brand" aria-label="3DMON Inicio">
+      <img src="/logo-solo.png" alt="3DMON Logo" class="header-logo" />
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="/#servicios" class="nav-anchor-link">Cómo Trabajamos</a>
+      <a href="/#proyectos" class="nav-anchor-link">Portafolio</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Cambiar entre modo claro y oscuro">
+        <span class="theme-opt theme-opt-light">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <span class="theme-label">Modo Claro</span>
+        </span>
+        <span class="theme-opt theme-opt-dark">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span class="theme-label">Modo Oscuro</span>
+        </span>
+      </button>
+      <a href="https://wa.me/542644113760" class="nav-cta" target="_blank" rel="noopener noreferrer">
+        Pedí tu Presupuesto
+      </a>
+    </nav>
+  </header>
+
+  <main class="article-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Inicio</a>
+      <span aria-hidden="true">/</span>
+      <a href="/blog/">Blog</a>
+      <span aria-hidden="true">/</span>
+      <span>Miniaturas y juegos de mesa en 3D</span>
+    </nav>
+
+    <article>
+      <header>
+        <div class="article-meta-row">
+          <span class="axis-badge axis-principiantes">Comprador y Redes</span>
+          <span>Actualizado 4 de diciembre de 2026 · 5 min de lectura</span>
+        </div>
+
+        <h1 class="article-title">Miniaturas, torres de dados y organizadores de juegos de mesa en 3D</h1>
+
+        <section class="direct-answer" aria-label="Respuesta directa">
+          <p class="direct-answer-label">Respuesta Directa</p>
+          <p>Las <strong>miniaturas y accesorios de juegos de mesa en 3D</strong> incluyen torres de dados, bandejas para fichas, escenografía para rol (D&D, Pathfinder) e insertos organizadores para ordenar las cartas dentro de la caja. En 3DMON los fabricamos a pedido en los colores de tu juego con envíos a toda Argentina.</p>
+        </section>
+
+        <div class="direct-cta-bar" role="region" aria-label="Consulta rápida por WhatsApp">
+          <p class="direct-cta-text"><strong>¿Querés encargarlo hoy?</strong> Cotizá gratis por WhatsApp con el link de esta guía.</p>
+          <button type="button" class="nav-cta" data-wa-msg="Hola 3DMON, quiero consultar por torres de dados, insertos o escenografía para juegos de mesa en 3D.">
+            Pedir Presupuesto
+          </button>
+        </div>
+
+        <figure class="article-hero-figure">
+          <img
+            src="/images/blog/miniaturas-juegos-mesa-3d.jpg"
+            alt="Torre de dados tipo castillo, miniaturas de fantasía y bandejas hexagonales impresas en 3D sobre tablero oscuro"
+            width="1200"
+            height="675"
+            loading="eager"
+            decoding="async"
+          />
+        </figure>
+      </header>
+
+      <div class="article-body">
+<p>Quien juega juegos de mesa modernos o rol sabe dos cosas: armar la mesa con todas las fichitas sueltas lleva 20 minutos eternos, y tirar los dados directo sobre cartas o miniaturas termina desordenando el tablero. La impresión 3D se volvió el mejor aliado de los tableros porque resuelve exactamente esos dos problemas a medida de cada caja.</p>
+
+        <h2>Accesorios de juegos de mesa y rol más pedidos</h2>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="Accesorios impresos en 3D para juegos de mesa y rol">
+          <table>
+            <caption>Piezas 3D favoritas de jugadores de mesa y Dungeon Masters</caption>
+            <thead>
+              <tr>
+                <th>Accesorio</th>
+                <th>Para qué sirve</th>
+                <th>Ventaja en la partida</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Accesorio"><strong>Insertos organizadores de caja</strong></td>
+                <td data-label="Para qué">Bandejas a medida para cartas enfundadas, tokens y dados</td>
+                <td data-label="Ventaja">Sacás las bandejas y empezás a jugar en 2 minutos</td>
+              </tr>
+              <tr>
+                <td data-label="Accesorio"><strong>Torres de dados (Dice Towers)</strong></td>
+                <td data-label="Para qué">Tiradas aleatorias limpias sin que los dados vuelen de la mesa</td>
+                <td data-label="Ventaja">Gran presencia visual (castillos, dragones o plegables)</td>
+              </tr>
+              <tr>
+                <td data-label="Accesorio"><strong>Escenografía y muros modulares</strong></td>
+                <td data-label="Para qué">Puertas, cofres, árboles, ruinas y grillas de combate</td>
+                <td data-label="Ventaja">Inmersión total en campañas de D&D y wargames</td>
+              </tr>
+              <tr>
+                <td data-label="Accesorio"><strong>Tarjeteros y contadores de vida</strong></td>
+                <td data-label="Para qué">Soportes inclinados de cartas y diales numéricos</td>
+                <td data-label="Ventaja">Mantiene ordenada la mano y los puntos de partida</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Insertos hechos para cartas enfundadas</h2>
+        <p>Un problema típico de los juegos comerciales es que al ponerle folios protectores (sleeves) a las cartas, ya no entran en la cuna de plástico original. En plataformas como Printables o MakerWorld hay insertos gratuitos diseñados específicamente para cartas enfundadas de Catan, Carcassonne, Terraforming Mars, Azul, Wingspan y cientos más; solo nos pasás el link como explicamos en <a href="/blog/encargar-impresion-3d-redes/">encargar desde redes</a> (o revisás <a href="/blog/resina-vs-filamento-cual-pedir/">cuándo pedir resina vs filamento</a>). Consultá precios en <a href="/blog/precio-presupuesto-impresion-3d/">presupuestos</a>, ahorrá frente a <a href="/blog/impresion-3d-mercado-libre/">Mercado Libre</a> y pedí envío con nuestro <a href="/blog/servicio-impresion-3d-argentina/">servicio en Argentina</a>.</p>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Preguntas Frecuentes</h2>
+          <details class="faq-item">
+            <summary>¿Pueden imprimir un inserto organizador para la caja exacta de mi juego de mesa?</summary>
+            <div class="faq-answer"><p>Sí. Solo decinos el nombre del juego (y si usás cartas con folios protectores) o mandanos el link del modelo y lo verificamos antes de imprimir.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Las torres de dados hacen mucho ruido o son firmes?</summary>
+            <div class="faq-answer"><p>Imprimimos torres sólidas y estables; podés sumarles fieltro adhesivo en la bandeja de caída si querés amortiguar el sonido.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Qué conviene para escenografía de rol y torres: filamento o resina?</summary>
+            <div class="faq-answer"><p>Para escenografía grande, insertos, torres de dados y porta cartas el filamento PLA/PLA+ es mucho más resistente y económico que la resina.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Pueden imprimir fichas en los colores exactos de cada jugador?</summary>
+            <div class="faq-answer"><p>Sí, podés elegir los tonos de cada bandeja o set de fichas para identificar rápido a cada jugador.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Hacen descuento si un grupo de rol pide varias torres o sets juntos?</summary>
+            <div class="faq-answer"><p>Sí, al imprimir varias piezas en una tanda aplicamos descuento por cantidad.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Envían accesorios de juegos de mesa a todo el país?</summary>
+            <div class="faq-answer"><p>Sí, despachamos a toda Argentina desde San Juan Capital.</p></div>
+          </details>
+        </section>
+
+        <aside class="cta-box">
+          <h2>Llevá tus partidas de mesa y rol al siguiente nivel</h2>
+          <p>Contanos qué juego tenés (Catan, D&amp;D, Warhammer, Gloomhaven) o mandanos el link del inserto/torre para cotizarlo.</p>
+          <div class="cta-actions">
+            <button
+              type="button"
+              class="nav-cta"
+              data-wa-msg="Hola 3DMON, quiero consultar por torres de dados, insertos o escenografía para juegos de mesa en 3D."
+            >
+              Consultar por WhatsApp
+            </button>
+            <a href="/" class="btn-outline-gold">Conocer Servicios 3DMON</a>
+          </div>
+        </aside>
+
+        <section class="related-reading" aria-labelledby="related-heading">
+          <h2 id="related-heading">Seguir leyendo</h2>
+          <div class="related-grid">
+            <a href="/blog/accesorios-cosplay-impresos-3d/" class="related-card">
+              <span class="axis-badge axis-principiantes">Comprador y Redes</span>
+              <h3>Accesorios y cascos cosplay impresos en 3D: props de cine y series</h3>
+              <p>Cómo encargar cascos, máscaras, escudos y props de cine, series o videojuegos escalados exactamente a tu medida.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/mates-personalizados-en-3d/" class="related-card">
+              <span class="axis-badge axis-principiantes">Comprador y Redes</span>
+              <h3>Mates personalizados en 3D: diseños temáticos seguros para usar</h3>
+              <p>Cómo funcionan los mates 3D con recipiente interior desmontable apto agua caliente, qué temáticas podés pedir y cómo limpiarlos.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/maquetas-estadios-futbol-3d/" class="related-card">
+              <span class="axis-badge axis-principiantes">Comprador y Redes</span>
+              <h3>Maquetas 3D de estadios de fútbol: réplicas a escala para coleccionar</h3>
+              <p>Réplicas a escala de estadios icónicos impresas en 3D en blanco, gris o colores del club para vitrinas, escritorios y regalos futboleros.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="/logo-solo.png" alt="3DMON" style="height: 40px; margin-bottom: 14px;" />
+        <p>Micropyme de Impresión 3D</p>
+        <p>San Juan, Capital</p>
+        <p>Envíos a todo el país</p>
+      </div>
+      <div class="footer-col">
+        <h4>SERVICIOS</h4>
+        <p>Impresión PLA / PETG</p>
+        <p>Prototipado Rápido</p>
+        <p>Pedidos Mayoristas</p>
+      </div>
+      <div class="footer-col">
+        <h4>GUÍAS Y BLOG</h4>
+        <a href="/blog/">Blog y Guías 3D</a>
+        <a href="/blog/?eje=principiantes">Comprador y Redes</a>
+        <a href="/blog/?eje=tecnico">Soluciones por Material</a>
+        <a href="/blog/?eje=comercial">Servicios y Presupuestos</a>
+      </div>
+      <div class="footer-col">
+        <h4>SEGUINOS</h4>
+        <a href="https://www.instagram.com/3d.mon_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/542644113760" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 3DMON - Laboratorio de Impresión. Todos los derechos reservados.</p>
+      <a
+        href="https://erikwebsite.com/"
+        target="_blank"
+        rel="noopener"
+        title="Diseño y desarrollo web de alta velocidad - Erik Website"
+        class="erik-badge"
+      >
+        <span class="erik-dot" aria-hidden="true"></span>
+        Desarrollo web por <strong>Erik Website</strong>
+      </a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/blog.js"></script>
+</body>
+
+</html>
