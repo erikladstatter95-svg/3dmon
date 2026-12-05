@@ -116,12 +116,12 @@
 - [x] **`[comercial]`** `/blog/comprar-impresora-vs-encargar/` — conviene comprar impresora 3D o encargar tus piezas
 - [x] **`[tecnico]`** `/blog/materiales-impresion-3d-guia/` — `de que material son las impresiones 3d` (`50/mes` · Bajo `13`)
 
-### Sábado 05/12 (5 artículos — Expansión Regional + Emprendedores)
-- [ ] **`[comercial]`** `/blog/impresion-3d-buenos-aires/` — `impresion 3d buenos aires` (`50/mes` · Medio `34`)
-- [ ] **`[comercial]`** `/blog/impresion-3d-mendoza-cuyo/` — impresión 3D para Mendoza y Cuyo con envío rápido desde San Juan
-- [ ] **`[comercial]`** `/blog/sellos-personalizados-impresos-3d/` — sellos 3D para cerámica, jabones, masa y packaging
-- [ ] **`[principiantes]`** `/blog/porta-sahumerios-decoracion-3d/` — decoración moderna en 3D: floreros nórdicos y porta sahumerios
-- [ ] **`[comercial]`** `/blog/impresion-3d-merchandising-eventos/` — merchandising 3D y regalos empresariales de fin de año
+### Sábado 05/12 (**COMPLETADA** — Expansión Regional + Emprendedores -> **60 guías totales**)
+- [x] **`[comercial]`** `/blog/impresion-3d-buenos-aires/` — `impresion 3d buenos aires` (`50/mes` · Medio `34`)
+- [x] **`[comercial]`** `/blog/impresion-3d-mendoza-cuyo/` — impresión 3D para Mendoza y Cuyo con envío rápido desde San Juan
+- [x] **`[comercial]`** `/blog/sellos-personalizados-impresos-3d/` — sellos 3D para cerámica, jabones, masa y packaging
+- [x] **`[principiantes]`** `/blog/porta-sahumerios-decoracion-3d/` — decoración moderna en 3D: floreros nórdicos y porta sahumerios
+- [x] **`[comercial]`** `/blog/impresion-3d-merchandising-eventos/` — merchandising 3D y regalos empresariales de fin de año
 
 ---
 

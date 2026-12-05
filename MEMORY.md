@@ -122,4 +122,7 @@
 - [x] **2026-12-04 — Semana 2 Viernes (5 artículos: Repuestos Autos, Cosplay, Juegos de Mesa/Rol, Comprar vs Encargar, Materiales Guía -> 55 guías totales):**
   - Publicados `repuestos-autos-impresos-3d`, `accesorios-cosplay-impresos-3d`, `miniaturas-juegos-mesa-3d`, `comprar-impresora-vs-encargar` y `materiales-impresion-3d-guia` con 5 fotografías editoriales nuevas `1200x675`.
   - Sincronizados `blog/index.html` (`55` guías: `P=18`, `T=10`, `C=27`), `sitemap.xml` + `public/sitemap.xml` (`57` URLs) y `llms.txt` + `public/llms.txt`.
+- [x] **2026-12-05 — Semana 2 Sábado (5 artículos: Buenos Aires, Mendoza/Cuyo, Sellos 3D, Decoración/Sahumerios, Merchandising Eventos -> 60 guías totales):**
+  - Publicados `impresion-3d-buenos-aires`, `impresion-3d-mendoza-cuyo`, `sellos-personalizados-impresos-3d`, `porta-sahumerios-decoracion-3d` e `impresion-3d-merchandising-eventos` (2 imágenes nuevas generadas + 3 fotos reales del taller `p5`, `p6`, `p7` por cuota `429` del generador).
+  - Sincronizados `blog/index.html` (`60` guías: `P=19`, `T=10`, `C=31`), `sitemap.xml` + `public/sitemap.xml` (`62` URLs) y `llms.txt` + `public/llms.txt`.
 - [ ] **Pendiente en Panel Cloudflare (manual del dueño):** Verificar *Always Use HTTPS* y revisar interruptor *Managed `robots.txt`* en AI Crawl Control si se desea permitir bots de entrenamiento además de los de búsqueda.
