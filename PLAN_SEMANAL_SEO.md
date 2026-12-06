@@ -71,6 +71,28 @@
 | **SerpBear Local** | `12/12` en Top 100 | `#3 impresion 3d san juan`, `#9 impresión en 3d cerca de mi`, `#10 impresiones 3d por mayor`. |
 | **Política de Boost esta semana** | **NO aplica Boost (0 URLs >= 14 días)** | Los 30 artículos tienen 1 a 3 días; recién a partir del **10–13 de diciembre** aplicará la primera cirugía de Boost. |
 
+### Auditoría Dominical — 6 de Diciembre de 2026 (60 Guías Activas · Plan Sprint Final 3 Días)
+
+| Indicador Clave (KPI) | Estado Medido (06/12/2026) | Diagnóstico y Hallazgo Clave |
+| :--- | :--- | :--- |
+| **Inventario Activo** | `62` URLs en `sitemap.xml` · `60` guías en `/blog/` (`19` P / `10` T / `31` C) | Semana 2 completada al 100% (`0` enlaces rotos en `1.371` links) |
+| **GSC (`sc-domain:3dmon.shop`)** | `28d`: `9` clics · `263` impr · **`2` URLs** (`/` + `/blog/impresion-maquetas-arquitectura-3d/`) | **Primer artículo del blog ya en GSC** (`impresión 3d maquetas`). `sitemap.xml` limpio (`62` enviadas, `0` errores). URL Inspection muestra `/blog/` y artículos en *Discovered - currently not indexed* (`lastCrawl=None`) porque `/` (React CSR) no enviaba enlaces directos ni `<noscript>` hacia los pilares del blog. |
+| **HTTPS / Cloudflare** | `http://3dmon.shop/` -> `https://3dmon.shop/` (`200 OK`) | Redirect HTTPS ya activo y sano. |
+| **Bing Webmaster Tools** | `InIndex: 4` · **Rastreadas 7d: `36` (`+10` vs 29/11)** · Sitemap `62` URLs `Success` | Crecimiento sostenido de rastreo vía IndexNow; clics activos en `costo de impresion 3d en argentina` (Pos #2) y `makeword3d stl` (Pos #2). |
+| **GA4 (`properties/513929397`)** | `Direct` `117` u. · `Organic Search` `9` u. · `AI Assistant` `3` u. (`100%` eng.) | Eventos activos: `generate_lead: 2`, `whatsapp_click: 2`, `faq_expand: 5`, `article_read_75: 4`. |
+| **SerpBear Local** | `12/12` en Top 100 | `#3 impresion 3d san juan`, `#9 impresión en 3d cerca de mi`, `#10 impresiones 3d por mayor`. |
+
+### Plan Maestro de 3 Días (6, 7 y 8 de Diciembre — Máximo Impacto + Autonomía Total)
+- **Día 1 (Domingo 06/12 — Cirugía Home, Hub `/blog/` y Flujo de Indexación):**
+  - Enriquecer Home (`index.html`, `src/App.jsx`, componentes): nuevo `<title>`/`<meta description>` orientado a CTR (`impresiones 3d san juan`), bloque **Servicios y Guías Más Pedidas** con **12 enlaces directos** a los pilares comerciales + bloque `<noscript>` estático en `index.html` para acelerar el rastreo de Googlebot, sección visible de **6 FAQs + `FAQPage` JSON-LD** en Home, WhatsApp prellenado en Hero/Header y limpieza de recursos externos/pesados.
+  - Actualizar Hub `/blog/index.html` al 100% enfoque comprador + accesos rápidos + JSON-LD `ItemList`.
+- **Día 2 (Lunes 07/12 — 5 Artículos de Alta Conversión + Pack Google Business Profile):**
+  - Publicar 5 artículos clave (`impresion-3d-rosario-envios`, `impresion-3d-tucuman-salta`, `carteles-logos-corporeos-3d`, `chapitas-accesorios-mascotas-3d`, `souvenirs-egresados-casamientos-3d` -> **65 guías**).
+  - Entregar pack listo para copiar/pegar en **Google Business Profile (Maps San Juan)** para captar clientes locales de inmediato.
+- **Día 3 (Martes 08/12 — Cierre 70 Guías + Kit de Autonomía 100% Gratuito):**
+  - Publicar últimos 5 artículos estratégicos (-> **70 guías**).
+  - Crear scripts `.bat` de doble clic (`1_AUDITORIA_SEMANAL.bat`, `2_INDEXAR_URLS.bat`, `3_PUBLICAR_BLOG.bat` + `GUIA_AUTONOMA_3DMON.md`) para operar, auditar, publicar y hacer Boost en el futuro sin depender de Antigravity.
+
 ---
 
 ## 3B. Plan de Ataque Semana 2 (Lunes 30/11 a Sábado 05/12 — 5 Artículos/Día = 30 Nuevos)

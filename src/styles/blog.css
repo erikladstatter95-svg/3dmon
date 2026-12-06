@@ -902,6 +902,35 @@ a {
   margin: 0;
 }
 
+/* Quick Commercial Shortcuts in Blog Hub */
+.hub-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 auto 22px;
+  max-width: 780px;
+}
+
+.hub-shortcuts a {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--accent-gold-ink);
+  background: rgba(233, 169, 0, 0.1);
+  border: 1px solid rgba(233, 169, 0, 0.35);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.hub-shortcuts a:hover {
+  background: rgba(233, 169, 0, 0.22);
+  transform: translateY(-1px);
+}
+
 /* Commercial CTA Box & Top Quick CTA */
 .direct-cta-bar {
   display: flex;

@@ -52,12 +52,12 @@
   <link rel="canonical" href="https://3dmon.shop/" />
 
   <!-- SEO Primary -->
-  <title>3DMON | Impresión 3D a Medida en San Juan y Argentina</title>
-  <meta name="title" content="3DMON | Impresión 3D a Medida en San Juan y Argentina" />
+  <title>Impresiones 3D en San Juan y Argentina | 3DMON</title>
+  <meta name="title" content="Impresiones 3D en San Juan y Argentina | 3DMON" />
   <meta name="description"
-    content="Servicio profesional de impresión 3D en San Juan con envíos a toda Argentina. Especialistas en PLA, PETG, repuestos técnicos, prototipos y merchandising por mayor." />
+    content="Impresiones 3D a medida en San Juan con envíos a toda Argentina. Presupuesto gratis por WhatsApp: llaveros, souvenirs, repuestos en PETG, regalos y prototipos." />
   <meta name="keywords"
-    content="impresión 3d argentina, impresión 3d san juan, diseño 3d personalizado, souvenirs 3d, repuestos 3d argentina, filamento pla petg" />
+    content="impresiones 3d san juan, impresion 3d san juan, impresiones 3d argentina, llaveros 3d personalizados, souvenirs 3d, repuestos 3d a medida, presupuesto impresion 3d" />
   <meta name="author" content="3DMON" />
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f2e8" />
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f0f0f" />
@@ -73,69 +73,128 @@
     }
   </script>
 
-  <!-- Structured Data (JSON-LD) -->
+  <!-- Structured Data (JSON-LD: LocalBusiness + FAQPage) -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "@id": "https://3dmon.shop/#organization",
-      "name": "3DMON",
-      "image": "https://3dmon.shop/logo-main.png",
-      "url": "https://3dmon.shop/",
-      "telephone": "+542644113760",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "San Juan",
-        "addressRegion": "San Juan",
-        "addressCountry": "AR"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -31.5375,
-        "longitude": -68.5364
-      },
-      "areaServed": [
-        { "@type": "City", "name": "San Juan" },
-        { "@type": "Country", "name": "Argentina" }
-      ],
-      "description": "Laboratorio profesional de impresión 3D a medida en San Juan con envíos a toda Argentina. PLA, PETG, repuestos, prototipado rápido y diseño personalizado.",
-      "sameAs": [
-        "https://www.instagram.com/3d.mon_/"
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Servicios de Impresión y Diseño 3D",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Impresión 3D a medida en PLA, PLA+ y PETG"
-            }
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://3dmon.shop/#organization",
+          "name": "3DMON",
+          "image": "https://3dmon.shop/logo-main.png",
+          "url": "https://3dmon.shop/",
+          "telephone": "+542644113760",
+          "priceRange": "$$",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "San Juan",
+            "addressRegion": "San Juan",
+            "addressCountry": "AR"
           },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Fabricación de repuestos rotos o discontinuados y diseño 3D"
-            }
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -31.5375,
+            "longitude": -68.5364
           },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Prototipado rápido para PyMEs e ingenieros"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Merchandising, llaveros y souvenirs 3D por mayor"
-            }
+          "areaServed": [
+            { "@type": "City", "name": "San Juan" },
+            { "@type": "Country", "name": "Argentina" }
+          ],
+          "description": "Laboratorio de impresiones 3D a medida en San Juan Capital con envíos a toda Argentina. Llaveros por mayor y NFC, souvenirs, repuestos en PETG, cortantes, regalos y prototipos.",
+          "sameAs": [
+            "https://www.instagram.com/3d.mon_/"
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Servicios de Impresión y Diseño 3D",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Impresiones 3D a medida en PLA, PLA+, PETG y TPU"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Fabricación de repuestos rotos o discontinuados para autos y hogar"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Llaveros personalizados por mayor, llaveros NFC y souvenirs 3D"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Prototipado rápido para PyMEs y maquetas de arquitectura 3D"
+                }
+              }
+            ]
           }
-        ]
-      }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://3dmon.shop/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Cómo pido un presupuesto de impresión 3D en 3DMON?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Envianos por WhatsApp tu archivo STL, un link de MakerWorld o redes sociales, o fotos con medidas aproximadas. Cotizamos gratis en 24 a 48 horas hábiles."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Hay un mínimo de compra para encargar piezas en 3D?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No exigimos cantidad mínima. Imprimimos desde un único repuesto o regalo personalizado hasta lotes mayoristas de llaveros, souvenirs o cortantes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Necesito tener el archivo 3D listo para mandar a imprimir?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No hace falta. Si no tenés el archivo STL, podés mandarnos el link de un video o fotos de tu pieza rota junto a una regla y nosotros buscamos o diseñamos el modelo."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Hacen envíos a todo el país o solo trabajan en San Juan?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Atendemos con retiro coordinado en San Juan Capital y enviamos pedidos protegidos a domicilio o sucursal a todas las provincias de Argentina."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Por qué conviene encargar directo en 3DMON en lugar de Mercado Libre?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Al comprar directo al taller evitás entre un 20% y un 35% de comisiones de plataforma, elegís colores y materiales resistentes como PETG o TPU, y consolidás todo en un único envío."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuánto tiempo demora la entrega de un pedido?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Los pedidos habituales se producen en 2 a 5 días hábiles según complejidad y cantidad; en lotes grandes o maquetas te confirmamos la fecha exacta al presupuestar."
+              }
+            }
+          ]
+        }
+      ]
     }
   </script>
 
@@ -144,16 +203,16 @@
   <meta property="og:locale" content="es_AR" />
   <meta property="og:site_name" content="3DMON" />
   <meta property="og:url" content="https://3dmon.shop/" />
-  <meta property="og:title" content="3DMON | Impresión 3D a Medida en San Juan y Argentina" />
+  <meta property="og:title" content="Impresiones 3D en San Juan y Argentina | 3DMON" />
   <meta property="og:description"
-    content="Materializamos tus ideas en San Juan con envíos a toda Argentina. Especialistas en PLA, PETG, repuestos a medida y merchandising 3D." />
+    content="Impresiones 3D a medida en San Juan con envíos a toda Argentina. Presupuesto gratis por WhatsApp: llaveros, souvenirs, repuestos en PETG, regalos y prototipos." />
   <meta property="og:image" content="https://3dmon.shop/logo-main.png" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="3DMON | Impresión 3D a Medida en San Juan y Argentina" />
+  <meta name="twitter:title" content="Impresiones 3D en San Juan y Argentina | 3DMON" />
   <meta name="twitter:description"
-    content="Servicio profesional de impresión 3D en San Juan con envíos a toda Argentina. PLA, PETG, repuestos y pedidos mayoristas." />
+    content="Impresiones 3D a medida en San Juan con envíos a toda Argentina. Presupuesto gratis por WhatsApp: llaveros, souvenirs, repuestos en PETG, regalos y prototipos." />
   <meta name="twitter:image" content="https://3dmon.shop/logo-main.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -167,9 +226,25 @@
   <div id="root"></div>
   <noscript>
     <main style="max-width:860px;margin:40px auto;padding:20px;font-family:sans-serif;line-height:1.6;">
-      <h1>3DMON | Impresión 3D a Medida en San Juan y Argentina</h1>
-      <p>Laboratorio de impresión 3D y modelado personalizado en San Juan Capital con envíos a todo el país. Fabricamos piezas en PLA, PLA+ y PETG, repuestos discontinuados, prototipos para PyMEs y merchandising por mayor.</p>
-      <p>Explorá nuestras guías prácticas y técnicas en el <a href="/blog/">Blog de Impresión 3D de 3DMON</a> o escribinos por <a href="https://wa.me/542644113760">WhatsApp</a>.</p>
+      <h1>3DMON | Impresiones 3D a Medida en San Juan y Argentina</h1>
+      <p>Laboratorio de impresión 3D y modelado personalizado en San Juan Capital con envíos a todo el país. Fabricamos piezas en PLA, PLA+, PETG y TPU, repuestos discontinuados, prototipos para PyMEs y merchandising por mayor.</p>
+      <h2>Servicios y Guías Más Pedidas</h2>
+      <ul>
+        <li><a href="/blog/">Catálogo completo de guías e ideas 3D (60 artículos)</a></li>
+        <li><a href="/blog/impresion-3d-san-juan/">Impresión 3D en San Juan Capital</a></li>
+        <li><a href="/blog/precio-presupuesto-impresion-3d/">Precio y presupuesto de impresión 3D en Argentina</a></li>
+        <li><a href="/blog/impresion-3d-mercado-libre/">Impresión 3D directa vs Mercado Libre: ahorrá comisiones</a></li>
+        <li><a href="/blog/regalos-navidad-personalizados-3d/">Regalos de Navidad personalizados en 3D</a></li>
+        <li><a href="/blog/adornos-regalos-navidad-3d/">Adornos de Navidad impresos en 3D</a></li>
+        <li><a href="/blog/llaveros-3d-personalizados-mayor/">Llaveros 3D personalizados por mayor</a></li>
+        <li><a href="/blog/llaveros-nfc-chip-3d/">Llaveros inteligentes con chip NFC</a></li>
+        <li><a href="/blog/souvenirs-impresos-en-3d/">Souvenirs impresos en 3D para 15 años y eventos</a></li>
+        <li><a href="/blog/repuestos-impresos-en-3d/">Repuestos impresos en 3D para autos y electrodomésticos</a></li>
+        <li><a href="/blog/cortantes-galletitas-3d-medida/">Cortantes de galletitas en 3D a medida</a></li>
+        <li><a href="/blog/impresion-3d-prototipos-pymes/">Prototipado rápido 3D para PyMEs y empresas</a></li>
+        <li><a href="/blog/impresion-maquetas-arquitectura-3d/">Maquetas de arquitectura impresas en 3D</a></li>
+      </ul>
+      <p>Consultá sin cargo por <a href="https://wa.me/542644113760">WhatsApp</a>.</p>
     </main>
   </noscript>
   <script type="module" src="/src/main.jsx"></script>

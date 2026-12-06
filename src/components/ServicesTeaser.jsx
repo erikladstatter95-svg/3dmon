@@ -17,7 +17,7 @@ const ServicesTeaser = () => {
                 <div className="process-split">
                     <div className="video-column">
                         <div className="video-card">
-                            <video autoPlay loop muted playsInline className="p-video">
+                            <video autoPlay loop muted playsInline preload="metadata" poster="/images/blog/adornos-regalos-navidad-3d.jpg" className="p-video">
                                 <source src="/ornamentos.mp4" type="video/mp4" />
                             </video>
                             <div className="video-label">En proceso: Adornos Navideños</div>

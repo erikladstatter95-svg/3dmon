@@ -41,7 +41,7 @@ const FunnelHighlights = () => {
                 <h3 className="sub-title">LO QUE DICEN NUESTROS CLIENTES</h3>
                 <div className="testimonial-card">
                     <div className="test-img-wrapper">
-                        <img src="/testimonial-sc.png" alt="Trabajo Karting" />
+                        <img src="/testimonial-sc.png" alt="Trabajo Karting" loading="lazy" decoding="async" />
                     </div>
                     <div className="test-content">
                         <p className="quote">"Geniooooo. Están re lindos. Me sorprendiste con los llaveros. Muchísimas gracias."</p>
@@ -62,7 +62,12 @@ const FunnelHighlights = () => {
                 </div>
                 <div className="trust-badge">
                     <span className="badge-icon">
-                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Flag_of_Argentina.svg" alt="Bandera de Argentina" width="30" height="19" loading="lazy" />
+                        <svg width="30" height="19" viewBox="0 0 20 13" aria-hidden="true" style={{ borderRadius: '2px' }}>
+                            <rect width="20" height="4.33" y="0" fill="#74ACDF" />
+                            <rect width="20" height="4.34" y="4.33" fill="#FFFFFF" />
+                            <rect width="20" height="4.33" y="8.67" fill="#74ACDF" />
+                            <circle cx="10" cy="6.5" r="1.4" fill="#F6B40E" />
+                        </svg>
                     </span>
                     <div className="badge-text">
                         <strong>Envíos Nacionales</strong>
