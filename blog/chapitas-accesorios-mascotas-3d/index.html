@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('3dmon_theme') || 'dark';
+      if (savedTheme !== 'light' && savedTheme !== 'dark') savedTheme = 'dark';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+    } catch (e) {}
+  </script>
+
+  <!-- Filtro de Trafico Interno (?soy_erik=1 / ?soy_3dmon=1 / localhost / localStorage) -->
+  <script id="dm-internal-filter">
+    (function () {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik') || p.get('soy_3dmon');
+        if (mode === '1') {
+          localStorage.setItem('dm_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('dm_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('dm_ignore_analytics') === '1'
+        ) {
+          window._dmIgnoreAnalytics = true;
+          window['ga-disable-G-E76DZMT0FL'] = true;
+        }
+        if (mode === '1' || mode === '0') {
+          window.addEventListener('DOMContentLoaded', function () {
+            var b = document.createElement('div');
+            b.style.cssText = 'position:fixed;bottom:20px;right:20px;z-index:99999;background:#0f172a;color:#3D8700;border:1px solid #3D8700;padding:12px 18px;border-radius:10px;font-family:sans-serif;font-size:13px;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,0.5);max-width:340px;';
+            b.textContent = mode === '1'
+              ? 'Filtro Interno Activado: Tus visitas en este navegador ya NO cuentan en GA4.'
+              : 'Filtro Interno Desactivado: Este navegador vuelve a enviar datos a GA4.';
+            document.body.appendChild(b);
+            setTimeout(function () { b.remove(); }, 6000);
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <title>Chapitas identificatorias para mascotas en 3D | 3DMON</title>
+  <meta name="description" content="Encargá chapitas identificatorias para perros y gatos impresas en 3D con nombre, teléfono en relieve y chip NFC opcional. Livianas e impermeables en 3DMON." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://3dmon.shop/blog/chapitas-accesorios-mascotas-3d/" />
+  <link rel="icon" type="image/png" href="/logo-solo.png" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="3DMON" />
+  <meta property="og:url" content="https://3dmon.shop/blog/chapitas-accesorios-mascotas-3d/" />
+  <meta property="og:title" content="Chapitas identificatorias para mascotas en 3D | 3DMON" />
+  <meta property="og:description" content="Encargá chapitas identificatorias para perros y gatos impresas en 3D con nombre, teléfono en relieve y chip NFC opcional. Livianas e impermeables en 3DMON." />
+  <meta property="og:image" content="https://3dmon.shop/images/blog/chapitas-accesorios-mascotas-3d.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Chapitas identificatorias para mascotas en 3D | 3DMON" />
+  <meta name="twitter:description" content="Encargá chapitas identificatorias para perros y gatos impresas en 3D con nombre, teléfono en relieve y chip NFC opcional. Livianas e impermeables en 3DMON." />
+  <meta name="twitter:image" content="https://3dmon.shop/images/blog/chapitas-accesorios-mascotas-3d.jpg" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E76DZMT0FL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    if (!window._dmIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-E76DZMT0FL');
+    }
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://3dmon.shop/blog/chapitas-accesorios-mascotas-3d/#article",
+      "headline": "Chapitas identificatorias para perros y gatos en 3D: con relieve y NFC",
+      "description": "Encargá chapitas identificatorias para perros y gatos impresas en 3D con nombre, teléfono en relieve y chip NFC opcional. Livianas e impermeables en 3DMON.",
+      "inLanguage": "es-AR",
+      "mainEntityOfPage": "https://3dmon.shop/blog/chapitas-accesorios-mascotas-3d/",
+      "datePublished": "2026-12-07T10:00:00-03:00",
+      "dateModified": "2026-12-07T10:00:00-03:00",
+      "author": {
+        "@type": "Organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/"
+      },
+      "publisher": {
+        "@type": "LocalBusiness",
+        "@id": "https://3dmon.shop/#organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://3dmon.shop/logo-main.png"
+        }
+      },
+      "image": "https://3dmon.shop/images/blog/chapitas-accesorios-mascotas-3d.jpg",
+      "breadcrumb": {
+        "@id": "https://3dmon.shop/blog/chapitas-accesorios-mascotas-3d/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://3dmon.shop/blog/chapitas-accesorios-mascotas-3d/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://3dmon.shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://3dmon.shop/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Chapitas y accesorios para mascotas en 3D",
+          "item": "https://3dmon.shop/blog/chapitas-accesorios-mascotas-3d/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://3dmon.shop/blog/chapitas-accesorios-mascotas-3d/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Sirven las chapitas 3D para gatos o perros muy chiquitos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, al ser sumamente livianas podemos hacerlas en tamaño mini de 2,5 a 3 cm para que no les molesten en el cuello."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se borra el número de teléfono con el agua o el barro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, porque los números están moldeados en relieve físico en otro color de plástico, no impresos con tinta superficial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo funciona la chapita con chip NFC si se pierde mi mascota?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Además del teléfono visible, el chip interno encapsulado permite que cualquier persona acerque su celular y abra directo un chat a tu WhatsApp sin tipear nada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Resiste que el perro se rasque o corra entre pastos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, las imprimimos con relleno sólido y ojal reforzado en PETG para máxima resistencia diaria."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Vienen con la argolla metálica lista para colgar del collar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, entregamos cada chapita armada con su argolla."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hacen envíos a todo el país y precios por mayor para pet shops?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, enviamos desde San Juan Capital a toda Argentina tanto por unidad como en packs para pet shops."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/blog.css" />
+</head>
+
+<body>
+  <header class="main-header">
+    <a href="/" class="header-brand" aria-label="3DMON Inicio">
+      <img src="/logo-solo.png" alt="3DMON Logo" class="header-logo" />
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="/#servicios" class="nav-anchor-link">Cómo Trabajamos</a>
+      <a href="/#proyectos" class="nav-anchor-link">Portafolio</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Cambiar entre modo claro y oscuro">
+        <span class="theme-opt theme-opt-light">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <span class="theme-label">Modo Claro</span>
+        </span>
+        <span class="theme-opt theme-opt-dark">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span class="theme-label">Modo Oscuro</span>
+        </span>
+      </button>
+      <a href="https://wa.me/542644113760" class="nav-cta" target="_blank" rel="noopener noreferrer">
+        Pedí tu Presupuesto
+      </a>
+    </nav>
+  </header>
+
+  <main class="article-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Inicio</a>
+      <span aria-hidden="true">/</span>
+      <a href="/blog/">Blog</a>
+      <span aria-hidden="true">/</span>
+      <span>Chapitas y accesorios para mascotas en 3D</span>
+    </nav>
+
+    <article>
+      <header>
+        <div class="article-meta-row">
+          <span class="axis-badge axis-principiantes">Comprador y Redes</span>
+          <span>Actualizado 7 de diciembre de 2026 · 5 min de lectura</span>
+        </div>
+
+        <h1 class="article-title">Chapitas identificatorias para perros y gatos en 3D: con relieve y NFC</h1>
+
+        <section class="direct-answer" aria-label="Respuesta directa">
+          <p class="direct-answer-label">Respuesta Directa</p>
+          <p>Las <strong>chapitas identificatorias para mascotas en 3D</strong> llevan el nombre de tu perro o gato adelante y tu teléfono atrás en relieve de dos colores que nunca se borra con la lluvia ni el barro. En 3DMON también las hacemos con chip NFC interno para abrir tu contacto al instante desde cualquier celular.</p>
+        </section>
+
+        <div class="direct-cta-bar" role="region" aria-label="Consulta rápida por WhatsApp">
+          <p class="direct-cta-text"><strong>¿Querés encargarlo hoy?</strong> Cotizá gratis por WhatsApp con el link de esta guía.</p>
+          <button type="button" class="nav-cta" data-wa-msg="Hola 3DMON, quiero encargar una chapita identificatoria en 3D para mi mascota.">
+            Pedir Presupuesto
+          </button>
+        </div>
+
+        <figure class="article-hero-figure">
+          <img
+            src="/images/blog/chapitas-accesorios-mascotas-3d.jpg"
+            alt="Chapitas coloridas impresas en 3D con forma de hueso y patita junto a collar negro mate sobre mesa oscura"
+            width="1200"
+            height="675"
+            loading="eager"
+            decoding="async"
+          />
+        </figure>
+      </header>
+
+      <div class="article-body">
+<p>Las chapitas metálicas grabadas muchas veces hacen ruido molesto todo el día contra el comedero, pesan demasiado en gatos o perros chiquitos y se rayan hasta que el teléfono queda ilegible. Las <strong>chapitas impresas en 3D</strong> solucionan esos tres problemas: pesan menos de 10 gramos, no tintinean y el relieve en dos colores se lee claro aunque la mascota corra en el parque o se moje.</p>
+
+        <h2>Opciones de chapitas y accesorios para mascotas</h2>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="Tipos de chapitas y accesorios 3D para perros y gatos">
+          <table>
+            <caption>Modelos más elegidos para perros, gatos y veterinarias</caption>
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Personalización</th>
+                <th>Ventaja clave</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Producto"><strong>Chapita clásica bicolor en relieve</strong></td>
+                <td data-label="Personalización">Forma de hueso, patita, corazón o escudo + nombre y teléfono</td>
+                <td data-label="Ventaja">Ultraliviana, silenciosa y lavable</td>
+              </tr>
+              <tr>
+                <td data-label="Producto"><strong>Chapita inteligente con <a href="/blog/llaveros-nfc-chip-3d/">chip NFC</a></strong></td>
+                <td data-label="Personalización">Nombre + teléfono visible + chip interno que abre tu WhatsApp</td>
+                <td data-label="Ventaja">Quien la encuentra acerca el celular y te escribe en 1 segundo</td>
+              </tr>
+              <tr>
+                <td data-label="Producto"><strong>Dispenser porta bolsitas para correa</strong></td>
+                <td data-label="Personalización">Forma de huesito o cápsula en el color del collar</td>
+                <td data-label="Ventaja">Se engancha fácil al pretal y no molesta al caminar</td>
+              </tr>
+              <tr>
+                <td data-label="Producto"><strong>Colgadores de correas con nombre</strong></td>
+                <td data-label="Personalización">Perchero de pared con silueta de la raza y nombre</td>
+                <td data-label="Ventaja">Mantiene ordenadas correas y pretales en la entrada</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Para perros muy activos o que se meten al agua, imprimimos las chapitas en <strong>PETG reforzado</strong> con ojal grueso para la argolla metálica. Si tenés una veterinaria, pet shop o guardería canina, armamos lotes mayoristas sin intermediarios de <a href="/blog/impresion-3d-mercado-libre/">Mercado Libre</a>. Revisá cómo presupuestamos en <a href="/blog/precio-presupuesto-impresion-3d/">precio y presupuesto de impresión 3D</a> y envíos nacionales en <a href="/blog/servicio-impresion-3d-argentina/">servicio en Argentina</a>.</p>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Preguntas Frecuentes</h2>
+          <details class="faq-item">
+            <summary>¿Sirven las chapitas 3D para gatos o perros muy chiquitos?</summary>
+            <div class="faq-answer"><p>Sí, al ser sumamente livianas podemos hacerlas en tamaño mini de 2,5 a 3 cm para que no les molesten en el cuello.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Se borra el número de teléfono con el agua o el barro?</summary>
+            <div class="faq-answer"><p>No, porque los números están moldeados en relieve físico en otro color de plástico, no impresos con tinta superficial.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cómo funciona la chapita con chip NFC si se pierde mi mascota?</summary>
+            <div class="faq-answer"><p>Además del teléfono visible, el chip interno encapsulado permite que cualquier persona acerque su celular y abra directo un chat a tu WhatsApp sin tipear nada.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Resiste que el perro se rasque o corra entre pastos?</summary>
+            <div class="faq-answer"><p>Sí, las imprimimos con relleno sólido y ojal reforzado en PETG para máxima resistencia diaria.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Vienen con la argolla metálica lista para colgar del collar?</summary>
+            <div class="faq-answer"><p>Sí, entregamos cada chapita armada con su argolla.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Hacen envíos a todo el país y precios por mayor para pet shops?</summary>
+            <div class="faq-answer"><p>Sí, enviamos desde San Juan Capital a toda Argentina tanto por unidad como en packs para pet shops.</p></div>
+          </details>
+        </section>
+
+        <aside class="cta-box">
+          <h2>Identificá a tu perro o gato con una chapita que no se borra</h2>
+          <p>Mandanos el nombre de tu mascota, el teléfono y la forma que te guste (hueso, patita, corazón o círculo) por WhatsApp.</p>
+          <div class="cta-actions">
+            <button
+              type="button"
+              class="nav-cta"
+              data-wa-msg="Hola 3DMON, quiero encargar una chapita identificatoria en 3D para mi mascota."
+            >
+              Consultar por WhatsApp
+            </button>
+            <a href="/" class="btn-outline-gold">Conocer Servicios 3DMON</a>
+          </div>
+        </aside>
+
+        <section class="related-reading" aria-labelledby="related-heading">
+          <h2 id="related-heading">Seguir leyendo</h2>
+          <div class="related-grid">
+            <a href="/blog/porta-sahumerios-decoracion-3d/" class="related-card">
+              <span class="axis-badge axis-principiantes">Comprador y Redes</span>
+              <h3>Decoración moderna en 3D: floreros nórdicos y porta sahumerios</h3>
+              <p>Piezas de decoración minimalista impresas en 3D para livings, dormitorios y showrooms: floreros para flores secas y porta sahumerios.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/accesorios-cosplay-impresos-3d/" class="related-card">
+              <span class="axis-badge axis-principiantes">Comprador y Redes</span>
+              <h3>Accesorios y cascos cosplay impresos en 3D: props de cine y series</h3>
+              <p>Cómo encargar cascos, máscaras, escudos y props de cine, series o videojuegos escalados exactamente a tu medida.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/miniaturas-juegos-mesa-3d/" class="related-card">
+              <span class="axis-badge axis-principiantes">Comprador y Redes</span>
+              <h3>Miniaturas, torres de dados y organizadores de juegos de mesa en 3D</h3>
+              <p>Cómo mejorar tus partidas de rol y juegos de mesa con torres de dados, insertos organizadores de cartas y escenografía impresa en 3D.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="/logo-solo.png" alt="3DMON" style="height: 40px; margin-bottom: 14px;" />
+        <p>Micropyme de Impresión 3D</p>
+        <p>San Juan, Capital</p>
+        <p>Envíos a todo el país</p>
+      </div>
+      <div class="footer-col">
+        <h4>SERVICIOS</h4>
+        <p>Impresión PLA / PETG</p>
+        <p>Prototipado Rápido</p>
+        <p>Pedidos Mayoristas</p>
+      </div>
+      <div class="footer-col">
+        <h4>GUÍAS Y BLOG</h4>
+        <a href="/blog/">Blog y Guías 3D</a>
+        <a href="/blog/?eje=principiantes">Comprador y Redes</a>
+        <a href="/blog/?eje=tecnico">Soluciones por Material</a>
+        <a href="/blog/?eje=comercial">Servicios y Presupuestos</a>
+      </div>
+      <div class="footer-col">
+        <h4>SEGUINOS</h4>
+        <a href="https://www.instagram.com/3d.mon_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/542644113760" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 3DMON - Laboratorio de Impresión. Todos los derechos reservados.</p>
+      <a
+        href="https://erikwebsite.com/"
+        target="_blank"
+        rel="noopener"
+        title="Diseño y desarrollo web de alta velocidad - Erik Website"
+        class="erik-badge"
+      >
+        <span class="erik-dot" aria-hidden="true"></span>
+        Desarrollo web por <strong>Erik Website</strong>
+      </a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/blog.js"></script>
+</body>
+
+</html>

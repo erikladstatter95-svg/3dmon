@@ -83,12 +83,8 @@
 | **SerpBear Local** | `12/12` en Top 100 | `#3 impresion 3d san juan`, `#9 impresión en 3d cerca de mi`, `#10 impresiones 3d por mayor`. |
 
 ### Plan Maestro de 3 Días (6, 7 y 8 de Diciembre — Máximo Impacto + Autonomía Total)
-- **Día 1 (Domingo 06/12 — Cirugía Home, Hub `/blog/` y Flujo de Indexación):**
-  - Enriquecer Home (`index.html`, `src/App.jsx`, componentes): nuevo `<title>`/`<meta description>` orientado a CTR (`impresiones 3d san juan`), bloque **Servicios y Guías Más Pedidas** con **12 enlaces directos** a los pilares comerciales + bloque `<noscript>` estático en `index.html` para acelerar el rastreo de Googlebot, sección visible de **6 FAQs + `FAQPage` JSON-LD** en Home, WhatsApp prellenado en Hero/Header y limpieza de recursos externos/pesados.
-  - Actualizar Hub `/blog/index.html` al 100% enfoque comprador + accesos rápidos + JSON-LD `ItemList`.
-- **Día 2 (Lunes 07/12 — 5 Artículos de Alta Conversión + Pack Google Business Profile):**
-  - Publicar 5 artículos clave (`impresion-3d-rosario-envios`, `impresion-3d-tucuman-salta`, `carteles-logos-corporeos-3d`, `chapitas-accesorios-mascotas-3d`, `souvenirs-egresados-casamientos-3d` -> **65 guías**).
-  - Entregar pack listo para copiar/pegar en **Google Business Profile (Maps San Juan)** para captar clientes locales de inmediato.
+- **Día 1 (Domingo 06/12 — COMPLETADO):** Cirugía Home (`12` pilares + `6` FAQs + `<noscript>` + CTR + LCP) y Hub `/blog/` (enfoque comprador + `ItemList`).
+- **Día 2 (Lunes 07/12 — COMPLETADO):** Publicados 5 artículos (`impresion-3d-la-plata`, `impresion-3d-tucuman-salta`, `carteles-logos-corporeos-3d`, `chapitas-accesorios-mascotas-3d`, `souvenirs-egresados-casamientos-3d` -> **65 guías**) + creado `PACK_GOOGLE_BUSINESS_3DMON.md` listo para Google Maps San Juan.
 - **Día 3 (Martes 08/12 — Cierre 70 Guías + Kit de Autonomía 100% Gratuito):**
   - Publicar últimos 5 artículos estratégicos (-> **70 guías**).
   - Crear scripts `.bat` de doble clic (`1_AUDITORIA_SEMANAL.bat`, `2_INDEXAR_URLS.bat`, `3_PUBLICAR_BLOG.bat` + `GUIA_AUTONOMA_3DMON.md`) para operar, auditar, publicar y hacer Boost en el futuro sin depender de Antigravity.
