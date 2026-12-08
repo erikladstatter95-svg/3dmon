@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('3dmon_theme') || 'dark';
+      if (savedTheme !== 'light' && savedTheme !== 'dark') savedTheme = 'dark';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+    } catch (e) {}
+  </script>
+
+  <!-- Filtro de Trafico Interno (?soy_erik=1 / ?soy_3dmon=1 / localhost / localStorage) -->
+  <script id="dm-internal-filter">
+    (function () {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var mode = p.get('soy_erik') || p.get('soy_3dmon');
+        if (mode === '1') {
+          localStorage.setItem('dm_ignore_analytics', '1');
+        } else if (mode === '0') {
+          localStorage.removeItem('dm_ignore_analytics');
+        }
+        if (
+          window.location.hostname === 'localhost' ||
+          window.location.hostname === '127.0.0.1' ||
+          localStorage.getItem('dm_ignore_analytics') === '1'
+        ) {
+          window._dmIgnoreAnalytics = true;
+          window['ga-disable-G-E76DZMT0FL'] = true;
+        }
+        if (mode === '1' || mode === '0') {
+          window.addEventListener('DOMContentLoaded', function () {
+            var b = document.createElement('div');
+            b.style.cssText = 'position:fixed;bottom:20px;right:20px;z-index:99999;background:#0f172a;color:#3D8700;border:1px solid #3D8700;padding:12px 18px;border-radius:10px;font-family:sans-serif;font-size:13px;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,0.5);max-width:340px;';
+            b.textContent = mode === '1'
+              ? 'Filtro Interno Activado: Tus visitas en este navegador ya NO cuentan en GA4.'
+              : 'Filtro Interno Desactivado: Este navegador vuelve a enviar datos a GA4.';
+            document.body.appendChild(b);
+            setTimeout(function () { b.remove(); }, 6000);
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <title>Cortantes 3D para porcelana fría y arcilla | 3DMON</title>
+  <meta name="description" content="Encargá cortantes con filo fino impresos en 3D para aros de arcilla polimérica, porcelana fría y cerámica artesanal. Combos a medida en 3DMON." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://3dmon.shop/blog/cortantes-porcelana-fria-arcilla/" />
+  <link rel="icon" type="image/png" href="/logo-solo.png" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="3DMON" />
+  <meta property="og:url" content="https://3dmon.shop/blog/cortantes-porcelana-fria-arcilla/" />
+  <meta property="og:title" content="Cortantes 3D para porcelana fría y arcilla | 3DMON" />
+  <meta property="og:description" content="Encargá cortantes con filo fino impresos en 3D para aros de arcilla polimérica, porcelana fría y cerámica artesanal. Combos a medida en 3DMON." />
+  <meta property="og:image" content="https://3dmon.shop/images/blog/cortantes-porcelana-fria-arcilla.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cortantes 3D para porcelana fría y arcilla | 3DMON" />
+  <meta name="twitter:description" content="Encargá cortantes con filo fino impresos en 3D para aros de arcilla polimérica, porcelana fría y cerámica artesanal. Combos a medida en 3DMON." />
+  <meta name="twitter:image" content="https://3dmon.shop/images/blog/cortantes-porcelana-fria-arcilla.jpg" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E76DZMT0FL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    if (!window._dmIgnoreAnalytics) {
+      gtag('js', new Date());
+      gtag('config', 'G-E76DZMT0FL');
+    }
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://3dmon.shop/blog/cortantes-porcelana-fria-arcilla/#article",
+      "headline": "Cortantes 3D para porcelana fría, arcilla polimérica y cerámica",
+      "description": "Encargá cortantes con filo fino impresos en 3D para aros de arcilla polimérica, porcelana fría y cerámica artesanal. Combos a medida en 3DMON.",
+      "inLanguage": "es-AR",
+      "mainEntityOfPage": "https://3dmon.shop/blog/cortantes-porcelana-fria-arcilla/",
+      "datePublished": "2026-12-08T10:50:00-03:00",
+      "dateModified": "2026-12-08T10:50:00-03:00",
+      "author": {
+        "@type": "Organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/"
+      },
+      "publisher": {
+        "@type": "LocalBusiness",
+        "@id": "https://3dmon.shop/#organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://3dmon.shop/logo-main.png"
+        }
+      },
+      "image": "https://3dmon.shop/images/blog/cortantes-porcelana-fria-arcilla.jpg",
+      "breadcrumb": {
+        "@id": "https://3dmon.shop/blog/cortantes-porcelana-fria-arcilla/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://3dmon.shop/blog/cortantes-porcelana-fria-arcilla/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://3dmon.shop/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://3dmon.shop/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cortantes para porcelana fría y arcilla",
+          "item": "https://3dmon.shop/blog/cortantes-porcelana-fria-arcilla/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://3dmon.shop/blog/cortantes-porcelana-fria-arcilla/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la diferencia entre un cortante de galletitas y uno para arcilla polimérica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El cortante para arcilla polimérica lleva un borde de corte mucho más delgado (alrededor de 0,4 a 0,6 mm) para cortar limpio sin levantar rebaba gruesa en piezas chiquitas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo mandar un dibujo propio para tener formas exclusivas que nadie más vende?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Envianos tus siluetas en blanco y negro o bosquejos con medidas y fabricamos tus cortantes exclusivos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo se limpian los cortantes de porcelana fría o arcilla?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con agua fría o tibia, un cepillito suave y maicena en el borde antes de cortar si la pasta es pegajosa. Nunca usar agua hirviendo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hacen descuentos llevando combos de 6, 10 o 15 mini cortantes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, los packs de 6 o más cortantes reducen bastante el costo por unidad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿También hacen rodillos o planchas de textura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, podemos imprimir sellos planos de textura botánica o geométrica para presionar sobre la arcilla."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Envían sets de cortantes a todo el país?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, despachamos en caja rígida desde San Juan Capital a toda Argentina."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://3dmon.shop/blog/cortantes-porcelana-fria-arcilla/#service",
+      "name": "Cortantes 3D filo fino para arcilla polimérica y porcelana fría",
+      "description": "Fabricación personalizada de cortantes de precisión y sellos de textura para bijouterie, cerámica y manualidades.",
+      "serviceType": "Impresión 3D a medida",
+      "areaServed": "Argentina",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://3dmon.shop/#organization",
+        "name": "3DMON",
+        "url": "https://3dmon.shop/",
+        "telephone": "+542644113760"
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/blog.css" />
+</head>
+
+<body>
+  <header class="main-header">
+    <a href="/" class="header-brand" aria-label="3DMON Inicio">
+      <img src="/logo-solo.png" alt="3DMON Logo" class="header-logo" />
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="/#servicios" class="nav-anchor-link">Cómo Trabajamos</a>
+      <a href="/#proyectos" class="nav-anchor-link">Portafolio</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Cambiar entre modo claro y oscuro">
+        <span class="theme-opt theme-opt-light">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <span class="theme-label">Modo Claro</span>
+        </span>
+        <span class="theme-opt theme-opt-dark">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span class="theme-label">Modo Oscuro</span>
+        </span>
+      </button>
+      <a href="https://wa.me/542644113760" class="nav-cta" target="_blank" rel="noopener noreferrer">
+        Pedí tu Presupuesto
+      </a>
+    </nav>
+  </header>
+
+  <main class="article-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Inicio</a>
+      <span aria-hidden="true">/</span>
+      <a href="/blog/">Blog</a>
+      <span aria-hidden="true">/</span>
+      <span>Cortantes para porcelana fría y arcilla</span>
+    </nav>
+
+    <article>
+      <header>
+        <div class="article-meta-row">
+          <span class="axis-badge axis-comercial">Comercial y Servicios</span>
+          <span>Actualizado 8 de diciembre de 2026 · 5 min de lectura</span>
+        </div>
+
+        <h1 class="article-title">Cortantes 3D para porcelana fría, arcilla polimérica y cerámica</h1>
+
+        <section class="direct-answer" aria-label="Respuesta directa">
+          <p class="direct-answer-label">Respuesta Directa</p>
+          <p>Los <strong>cortantes 3D para porcelana fría y arcilla polimérica</strong> se diseñan con filo extra fino de 0,4 a 0,6 mm para cortar aros, dijes y piezas de cerámica sin dejar rebabas ni deformar la pasta. En 3DMON fabricamos formas exclusivas, juegos en varias escalas y combos para emprendedoras en Argentina.</p>
+        </section>
+
+        <div class="direct-cta-bar" role="region" aria-label="Consulta rápida por WhatsApp">
+          <p class="direct-cta-text"><strong>¿Querés encargarlo hoy?</strong> Cotizá gratis por WhatsApp con el link de esta guía.</p>
+          <button type="button" class="nav-cta" data-wa-msg="Hola 3DMON, quiero consultar por cortantes en 3D con filo fino para arcilla polimérica / porcelana fría.">
+            Pedir Presupuesto
+          </button>
+        </div>
+
+        <figure class="article-hero-figure">
+          <img
+            src="/images/blog/cortantes-porcelana-fria-arcilla.jpg"
+            alt="Mini cortantes pastel impresos en 3D de arco, hojas y formas geométricas junto a piezas de arcilla polimérica"
+            width="1200"
+            height="675"
+            loading="eager"
+            decoding="async"
+          />
+        </figure>
+      </header>
+
+      <div class="article-body">
+<p>Quien fabrica aros de arcilla polimérica, dijes o souvenirs en porcelana fría sabe que un cortante común de galletitas tiene el borde demasiado grueso y aplasta la pasta al cortar. Los cortantes específicos para manualidades llevan un <strong>perfil escalonado con base firme y filo fino</strong> que corta limpio en una sola presión y reduce muchísimo el tiempo de lijado.</p>
+
+        <h2>Qué sets para manualidades y cerámica fabricamos</h2>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="Tipos de cortantes 3D para arcilla polimérica y porcelana fría">
+          <table>
+            <caption>Opciones más pedidas por emprendimientos de bijouterie y cerámica</caption>
+            <thead>
+              <tr>
+                <th>Tipo de herramienta</th>
+                <th>Tamaños habituales</th>
+                <th>Uso ideal</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Herramienta"><strong>Mini cortantes para aros (arcos, hojas, orgánicos)</strong></td>
+                <td data-label="Tamaños">1,5 a 4,5 cm</td>
+                <td data-label="Uso">Bijouterie en arcilla polimérica con corte limpio</td>
+              </tr>
+              <tr>
+                <td data-label="Herramienta"><strong>Sets escalonados (3 o 4 tamaños iguales)</strong></td>
+                <td data-label="Tamaños">2, 3, 4 y 5 cm</td>
+                <td data-label="Uso">Piezas concéntricas, aros colgantes y capas</td>
+              </tr>
+              <tr>
+                <td data-label="Herramienta"><strong>Cortantes de porcelana fría (souvenirs)</strong></td>
+                <td data-label="Tamaños">4 a 8 cm</td>
+                <td data-label="Uso">Apliques temáticos, letras y figuras repetibles</td>
+              </tr>
+              <tr>
+                <td data-label="Herramienta"><strong><a href="/blog/sellos-personalizados-impresos-3d/">Sellos y texturizadores con marca</a></strong></td>
+                <td data-label="Tamaños">A medida</td>
+                <td data-label="Uso">Estampar tu firma atrás de cada pieza de cerámica o arcilla</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Combiná tus cortantes de arcilla con <a href="/blog/sellos-personalizados-impresos-3d/">sellos personalizados con tu logo</a> en un solo envío, ahorrando frente a comprar sueltos en <a href="/blog/impresion-3d-mercado-libre/">Mercado Libre</a>. Consultá precios por pack en <a href="/blog/precio-presupuesto-impresion-3d/">presupuestos de impresión 3D</a> y envíos nacionales en <a href="/blog/servicio-impresion-3d-argentina/">servicio en Argentina</a>.</p>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Preguntas Frecuentes</h2>
+          <details class="faq-item">
+            <summary>¿Cuál es la diferencia entre un cortante de galletitas y uno para arcilla polimérica?</summary>
+            <div class="faq-answer"><p>El cortante para arcilla polimérica lleva un borde de corte mucho más delgado (alrededor de 0,4 a 0,6 mm) para cortar limpio sin levantar rebaba gruesa en piezas chiquitas.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Puedo mandar un dibujo propio para tener formas exclusivas que nadie más vende?</summary>
+            <div class="faq-answer"><p>Sí. Envianos tus siluetas en blanco y negro o bosquejos con medidas y fabricamos tus cortantes exclusivos.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cómo se limpian los cortantes de porcelana fría o arcilla?</summary>
+            <div class="faq-answer"><p>Con agua fría o tibia, un cepillito suave y maicena en el borde antes de cortar si la pasta es pegajosa. Nunca usar agua hirviendo.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Hacen descuentos llevando combos de 6, 10 o 15 mini cortantes?</summary>
+            <div class="faq-answer"><p>Sí, los packs de 6 o más cortantes reducen bastante el costo por unidad.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿También hacen rodillos o planchas de textura?</summary>
+            <div class="faq-answer"><p>Sí, podemos imprimir sellos planos de textura botánica o geométrica para presionar sobre la arcilla.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>¿Envían sets de cortantes a todo el país?</summary>
+            <div class="faq-answer"><p>Sí, despachamos en caja rígida desde San Juan Capital a toda Argentina.</p></div>
+          </details>
+        </section>
+
+        <aside class="cta-box">
+          <h2>Creá tu colección exclusiva de aros y piezas artesanales</h2>
+          <p>Mandanos las siluetas o medidas en centímetros por WhatsApp y te armamos tu set de cortantes con filo limpio.</p>
+          <div class="cta-actions">
+            <button
+              type="button"
+              class="nav-cta"
+              data-wa-msg="Hola 3DMON, quiero consultar por cortantes en 3D con filo fino para arcilla polimérica / porcelana fría."
+            >
+              Consultar por WhatsApp
+            </button>
+            <a href="/" class="btn-outline-gold">Conocer Servicios 3DMON</a>
+          </div>
+        </aside>
+
+        <section class="related-reading" aria-labelledby="related-heading">
+          <h2 id="related-heading">Seguir leyendo</h2>
+          <div class="related-grid">
+            <a href="/blog/impresion-3d-bariloche-patagonia/" class="related-card">
+              <span class="axis-badge axis-comercial">Comercial y Servicios</span>
+              <h3>Impresión 3D para Bariloche y la Patagonia: piezas resistentes y envíos</h3>
+              <p>Servicio online de impresión 3D para Bariloche, San Martín de los Andes, Comodoro, Puerto Madryn y Ushuaia en materiales aptos frío y humedad.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/accesorios-bicicletas-motos-3d/" class="related-card">
+              <span class="axis-badge axis-comercial">Comercial y Servicios</span>
+              <h3>Accesorios y soportes para bicicletas y motos impresos en 3D (PETG/TPU)</h3>
+              <p>Piezas funcionales en PETG y TPU flexible para ciclismo, MTB y motos: soportes de GPS/luces, guías de cables, tapones y protectores.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+            <a href="/blog/impresion-3d-la-plata/" class="related-card">
+              <span class="axis-badge axis-comercial">Comercial y Servicios</span>
+              <h3>Impresión 3D para La Plata: maquetas, prototipos y lotes a medida</h3>
+              <p>Cómo encargar piezas en 3D desde La Plata, City Bell, Berisso y Ensenada sin mínimos de compra: presupuesto gratis en 24-48 hs.</p>
+              <span class="related-card-more">Leer guía</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="/logo-solo.png" alt="3DMON" style="height: 40px; margin-bottom: 14px;" />
+        <p>Micropyme de Impresión 3D</p>
+        <p>San Juan, Capital</p>
+        <p>Envíos a todo el país</p>
+      </div>
+      <div class="footer-col">
+        <h4>SERVICIOS</h4>
+        <p>Impresión PLA / PETG</p>
+        <p>Prototipado Rápido</p>
+        <p>Pedidos Mayoristas</p>
+      </div>
+      <div class="footer-col">
+        <h4>GUÍAS Y BLOG</h4>
+        <a href="/blog/">Blog y Guías 3D</a>
+        <a href="/blog/?eje=principiantes">Comprador y Redes</a>
+        <a href="/blog/?eje=tecnico">Soluciones por Material</a>
+        <a href="/blog/?eje=comercial">Servicios y Presupuestos</a>
+      </div>
+      <div class="footer-col">
+        <h4>SEGUINOS</h4>
+        <a href="https://www.instagram.com/3d.mon_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/542644113760" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 3DMON - Laboratorio de Impresión. Todos los derechos reservados.</p>
+      <a
+        href="https://erikwebsite.com/"
+        target="_blank"
+        rel="noopener"
+        title="Diseño y desarrollo web de alta velocidad - Erik Website"
+        class="erik-badge"
+      >
+        <span class="erik-dot" aria-hidden="true"></span>
+        Desarrollo web por <strong>Erik Website</strong>
+      </a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/blog.js"></script>
+</body>
+
+</html>

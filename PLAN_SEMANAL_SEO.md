@@ -85,9 +85,9 @@
 ### Plan Maestro de 3 Días (6, 7 y 8 de Diciembre — Máximo Impacto + Autonomía Total)
 - **Día 1 (Domingo 06/12 — COMPLETADO):** Cirugía Home (`12` pilares + `6` FAQs + `<noscript>` + CTR + LCP) y Hub `/blog/` (enfoque comprador + `ItemList`).
 - **Día 2 (Lunes 07/12 — COMPLETADO):** Publicados 5 artículos (`impresion-3d-la-plata`, `impresion-3d-tucuman-salta`, `carteles-logos-corporeos-3d`, `chapitas-accesorios-mascotas-3d`, `souvenirs-egresados-casamientos-3d` -> **65 guías**) + creado `PACK_GOOGLE_BUSINESS_3DMON.md` listo para Google Maps San Juan.
-- **Día 3 (Martes 08/12 — Cierre 70 Guías + Kit de Autonomía 100% Gratuito):**
-  - Publicar últimos 5 artículos estratégicos (-> **70 guías**).
-  - Crear scripts `.bat` de doble clic (`1_AUDITORIA_SEMANAL.bat`, `2_INDEXAR_URLS.bat`, `3_PUBLICAR_BLOG.bat` + `GUIA_AUTONOMA_3DMON.md`) para operar, auditar, publicar y hacer Boost en el futuro sin depender de Antigravity.
+- **Día 3 (Martes 08/12 — COMPLETADO · Cierre 70 Guías + Kit de Autonomía 100% Gratuito):**
+  - Publicados los últimos 5 artículos estratégicos (`impresion-3d-bariloche-patagonia`, `cortantes-porcelana-fria-arcilla`, `accesorios-bicicletas-motos-3d`, `organizadores-maquillaje-bano-3d`, `regalos-san-valentin-parejas-3d` -> **70 guías totales**, **72 URLs** en `sitemap.xml`).
+  - Creado y validado el Kit de Autonomía 100% gratuito en la raíz del repo: `1_AUDITORIA_SEMANAL.bat`, `2_INDEXAR_URLS.bat`, `3_PUBLICAR_NUEVOS_ARTICULOS.bat`, `GUIA_AUTONOMA_3DMON.md`, `scratch/plantilla_articulo_nuevo.json` y `scratch/mis_articulos_nuevos.json`.
 
 ---
 

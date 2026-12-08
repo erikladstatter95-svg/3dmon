@@ -169,7 +169,7 @@ function App() {
               ))}
             </div>
             <div className="home-guides-footer">
-              <a href="/blog/" className="cta-button-outline">EXPLORAR LAS 65 GUÍAS DEL BLOG</a>
+              <a href="/blog/" className="cta-button-outline">EXPLORAR LAS 70 GUÍAS DEL BLOG</a>
             </div>
           </div>
         </section>
